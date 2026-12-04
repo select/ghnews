@@ -1,12 +1,215 @@
 {
   "date": "2026-12-04",
   "since": "daily",
-  "fetched_at": "2026-12-04T09:03:19.364Z",
-  "first_fetched_at": "2026-12-04T09:00:02.314Z",
-  "snapshots": 2,
-  "updated_at": "2026-12-04T09:03:19.364Z",
-  "total_count": 16,
+  "fetched_at": "2026-12-04T17:00:05.301Z",
+  "first_fetched_at": "2026-12-04T09:03:19.364Z",
+  "snapshots": 3,
+  "updated_at": "2026-12-04T17:00:05.301Z",
+  "total_count": 25,
   "items": [
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 339262,
+      "forks": 28634,
+      "stars_today": 743,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "mattpocock",
+        "avatar": "https://github.com/mattpocock.png",
+        "url": "https://github.com/mattpocock"
+      }
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "html_url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 90941,
+      "forks": 39482,
+      "stars_today": 47,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "bitcoin",
+        "avatar": "https://github.com/bitcoin.png",
+        "url": "https://github.com/bitcoin"
+      }
+    },
+    {
+      "id": "thesysdev/openui",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 16944,
+      "forks": 1159,
+      "stars_today": 222,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "thesysdev",
+        "avatar": "https://github.com/thesysdev.png",
+        "url": "https://github.com/thesysdev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+    },
+    {
+      "id": "andrewyng/openworker",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "html_url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "stars": 20286,
+      "forks": 2917,
+      "stars_today": 291,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "andrewyng",
+        "avatar": "https://github.com/andrewyng.png",
+        "url": "https://github.com/andrewyng"
+      }
+    },
+    {
+      "id": "Universidade-Livre/ciencia-da-computacao",
+      "name": "ciencia-da-computacao",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "html_url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "stars": 21253,
+      "forks": 1711,
+      "stars_today": 58,
+      "window": "today",
+      "language": null,
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "Universidade-Livre",
+        "avatar": "https://github.com/Universidade-Livre.png",
+        "url": "https://github.com/Universidade-Livre"
+      }
+    },
+    {
+      "id": "ravindu644/Droidspaces-OSS",
+      "name": "Droidspaces-OSS",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "html_url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "stars": 2981,
+      "forks": 321,
+      "stars_today": 134,
+      "window": "today",
+      "language": "Kotlin",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "ravindu644",
+        "avatar": "https://github.com/ravindu644.png",
+        "url": "https://github.com/ravindu644"
+      }
+    },
+    {
+      "id": "Infisical/infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "html_url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 31212,
+      "forks": 2530,
+      "stars_today": 102,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "Infisical",
+        "avatar": "https://github.com/Infisical.png",
+        "url": "https://github.com/Infisical"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+    },
+    {
+      "id": "cursor/plugins",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "html_url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 21581,
+      "forks": 2590,
+      "stars_today": 279,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T09:00:02.314Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "cursor",
+        "avatar": "https://github.com/cursor.png",
+        "url": "https://github.com/cursor"
+      }
+    },
+    {
+      "id": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 60515,
+      "forks": 4864,
+      "stars_today": 156,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "ChromeDevTools",
+        "avatar": "https://github.com/ChromeDevTools.png",
+        "url": "https://github.com/ChromeDevTools"
+      }
+    },
+    {
+      "id": "TauricResearch/TradingAgents",
+      "name": "TradingAgents",
+      "full_name": "TauricResearch/TradingAgents",
+      "html_url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "stars": 124904,
+      "forks": 23865,
+      "stars_today": 212,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T17:00:05.301Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
+      "owner": {
+        "login": "TauricResearch",
+        "avatar": "https://github.com/TauricResearch.png",
+        "url": "https://github.com/TauricResearch"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/909213664/8cfc671d-b54b-400e-beab-8ef0bbf39aa1"
+    },
     {
       "id": "elementalsouls/Claude-BugHunter",
       "name": "Claude-BugHunter",
@@ -20,7 +223,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "elementalsouls",
         "avatar": "https://github.com/elementalsouls.png",
@@ -41,7 +244,7 @@
       "language": "Shell",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "obra",
         "avatar": "https://github.com/obra.png",
@@ -61,7 +264,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "HKUDS",
         "avatar": "https://github.com/HKUDS.png",
@@ -81,31 +284,11 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "jingyaogong",
         "avatar": "https://github.com/jingyaogong.png",
         "url": "https://github.com/jingyaogong"
-      }
-    },
-    {
-      "id": "cursor/plugins",
-      "name": "plugins",
-      "full_name": "cursor/plugins",
-      "html_url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "stars": 21485,
-      "forks": 2558,
-      "stars_today": 290,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-04T00:00:00Z",
-      "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
-      "owner": {
-        "login": "cursor",
-        "avatar": "https://github.com/cursor.png",
-        "url": "https://github.com/cursor"
       }
     },
     {
@@ -121,7 +304,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "firecrawl",
         "avatar": "https://github.com/firecrawl.png",
@@ -142,7 +325,7 @@
       "language": "C",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "nginx",
         "avatar": "https://github.com/nginx.png",
@@ -162,7 +345,7 @@
       "language": "C++",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "openvinotoolkit",
         "avatar": "https://github.com/openvinotoolkit.png",
@@ -182,7 +365,7 @@
       "language": "HTML",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "cathrynlavery",
         "avatar": "https://github.com/cathrynlavery.png",
@@ -202,7 +385,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "mvanhorn",
         "avatar": "https://github.com/mvanhorn.png",
@@ -222,7 +405,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "google-labs-code",
         "avatar": "https://github.com/google-labs-code.png",
@@ -242,7 +425,7 @@
       "language": "Shell",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "mjmirza",
         "avatar": "https://github.com/mjmirza.png",
@@ -262,7 +445,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "Tracer-Cloud",
         "avatar": "https://github.com/Tracer-Cloud.png",
@@ -283,7 +466,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "toeverything",
         "avatar": "https://github.com/toeverything.png",
@@ -304,7 +487,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "XiaoYouChR",
         "avatar": "https://github.com/XiaoYouChR.png",
@@ -325,7 +508,7 @@
       "language": "Python",
       "created_at": "2026-12-04T00:00:00Z",
       "first_seen": "2026-12-04T09:00:02.314Z",
-      "last_seen": "2026-12-04T09:03:19.364Z",
+      "last_seen": "2026-12-04T17:00:05.301Z",
       "owner": {
         "login": "zhouxiaoka",
         "avatar": "https://github.com/zhouxiaoka.png",
