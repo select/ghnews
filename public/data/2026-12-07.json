@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-07",
+  "since": "daily",
+  "fetched_at": "2026-12-07T09:00:04.284Z",
+  "first_fetched_at": "2026-12-07T09:00:04.284Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-07T09:00:04.284Z",
+  "total_count": 12,
+  "items": [
+    {
+      "id": "Niko1221/Strata",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "html_url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 55077,
+      "forks": 6357,
+      "stars_today": 1170,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "Niko1221",
+        "avatar": "https://github.com/Niko1221.png",
+        "url": "https://github.com/Niko1221"
+      }
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "html_url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 91900,
+      "forks": 39781,
+      "stars_today": 276,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "bitcoin",
+        "avatar": "https://github.com/bitcoin.png",
+        "url": "https://github.com/bitcoin"
+      }
+    },
+    {
+      "id": "andrewyng/openworker",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "html_url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "stars": 21686,
+      "forks": 3199,
+      "stars_today": 427,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "andrewyng",
+        "avatar": "https://github.com/andrewyng.png",
+        "url": "https://github.com/andrewyng"
+      }
+    },
+    {
+      "id": "jundot/omlx",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "html_url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 24863,
+      "forks": 2471,
+      "stars_today": 306,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "jundot",
+        "avatar": "https://github.com/jundot.png",
+        "url": "https://github.com/jundot"
+      }
+    },
+    {
+      "id": "jesdga95/basalt",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "html_url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": 3667,
+      "forks": 692,
+      "stars_today": 304,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "jesdga95",
+        "avatar": "https://github.com/jesdga95.png",
+        "url": "https://github.com/jesdga95"
+      }
+    },
+    {
+      "id": "Infisical/infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "html_url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 32778,
+      "forks": 2844,
+      "stars_today": 702,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "Infisical",
+        "avatar": "https://github.com/Infisical.png",
+        "url": "https://github.com/Infisical"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+    },
+    {
+      "id": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 61530,
+      "forks": 5149,
+      "stars_today": 405,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "ChromeDevTools",
+        "avatar": "https://github.com/ChromeDevTools.png",
+        "url": "https://github.com/ChromeDevTools"
+      }
+    },
+    {
+      "id": "RinDig/icm-architect",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "html_url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 7738,
+      "forks": 702,
+      "stars_today": 2723,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "RinDig",
+        "avatar": "https://github.com/RinDig.png",
+        "url": "https://github.com/RinDig"
+      }
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 81841,
+      "forks": 7789,
+      "stars_today": 476,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "unslothai",
+        "avatar": "https://github.com/unslothai.png",
+        "url": "https://github.com/unslothai"
+      }
+    },
+    {
+      "id": "thesysdev/openui",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 19820,
+      "forks": 1505,
+      "stars_today": 1056,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "thesysdev",
+        "avatar": "https://github.com/thesysdev.png",
+        "url": "https://github.com/thesysdev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+    },
+    {
+      "id": "ArnasDon/wacrm",
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "html_url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "stars": 3736,
+      "forks": 7547,
+      "stars_today": 357,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "ArnasDon",
+        "avatar": "https://github.com/ArnasDon.png",
+        "url": "https://github.com/ArnasDon"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 8107,
+      "forks": 1633,
+      "stars_today": 73,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-07T09:00:04.284Z",
+      "last_seen": "2026-12-07T09:00:04.284Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    }
+  ]
+}
