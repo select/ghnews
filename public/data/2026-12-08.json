@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-08",
+  "since": "daily",
+  "fetched_at": "2026-12-08T09:00:03.631Z",
+  "first_fetched_at": "2026-12-08T09:00:03.631Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-08T09:00:03.631Z",
+  "total_count": 16,
+  "items": [
+    {
+      "id": "RinDig/icm-architect",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "html_url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 9405,
+      "forks": 882,
+      "stars_today": 1293,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "RinDig",
+        "avatar": "https://github.com/RinDig.png",
+        "url": "https://github.com/RinDig"
+      }
+    },
+    {
+      "id": "Niko1221/Strata",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "html_url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 56984,
+      "forks": 6599,
+      "stars_today": 2852,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "Niko1221",
+        "avatar": "https://github.com/Niko1221.png",
+        "url": "https://github.com/Niko1221"
+      }
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "html_url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 92160,
+      "forks": 39889,
+      "stars_today": 573,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "bitcoin",
+        "avatar": "https://github.com/bitcoin.png",
+        "url": "https://github.com/bitcoin"
+      }
+    },
+    {
+      "id": "thesysdev/openui",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 21040,
+      "forks": 1649,
+      "stars_today": 1306,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "thesysdev",
+        "avatar": "https://github.com/thesysdev.png",
+        "url": "https://github.com/thesysdev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+    },
+    {
+      "id": "Infisical/infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "html_url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 33237,
+      "forks": 2946,
+      "stars_today": 582,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "Infisical",
+        "avatar": "https://github.com/Infisical.png",
+        "url": "https://github.com/Infisical"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+    },
+    {
+      "id": "jesdga95/basalt",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "html_url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": 4282,
+      "forks": 823,
+      "stars_today": 523,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "jesdga95",
+        "avatar": "https://github.com/jesdga95.png",
+        "url": "https://github.com/jesdga95"
+      }
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 12247,
+      "forks": 1009,
+      "stars_today": 1026,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "magnitudedev",
+        "avatar": "https://github.com/magnitudedev.png",
+        "url": "https://github.com/magnitudedev"
+      }
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 82300,
+      "forks": 7909,
+      "stars_today": 483,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "unslothai",
+        "avatar": "https://github.com/unslothai.png",
+        "url": "https://github.com/unslothai"
+      }
+    },
+    {
+      "id": "jundot/omlx",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "html_url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 25082,
+      "forks": 2581,
+      "stars_today": 305,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "jundot",
+        "avatar": "https://github.com/jundot.png",
+        "url": "https://github.com/jundot"
+      }
+    },
+    {
+      "id": "lukasz-madon/awesome-remote-job",
+      "name": "awesome-remote-job",
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "html_url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": 54827,
+      "forks": 5322,
+      "stars_today": 1780,
+      "window": "today",
+      "language": null,
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "lukasz-madon",
+        "avatar": "https://github.com/lukasz-madon.png",
+        "url": "https://github.com/lukasz-madon"
+      }
+    },
+    {
+      "id": "flectar/mail",
+      "name": "mail",
+      "full_name": "flectar/mail",
+      "html_url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "stars": 3360,
+      "forks": 298,
+      "stars_today": 270,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "flectar",
+        "avatar": "https://github.com/flectar.png",
+        "url": "https://github.com/flectar"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1355349898/e72232c7-a99d-4448-83e8-4025345a1544"
+    },
+    {
+      "id": "jackwener/OpenCLI",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "html_url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "stars": 32469,
+      "forks": 3241,
+      "stars_today": 124,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "jackwener",
+        "avatar": "https://github.com/jackwener.png",
+        "url": "https://github.com/jackwener"
+      }
+    },
+    {
+      "id": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 61928,
+      "forks": 5233,
+      "stars_today": 432,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "ChromeDevTools",
+        "avatar": "https://github.com/ChromeDevTools.png",
+        "url": "https://github.com/ChromeDevTools"
+      }
+    },
+    {
+      "id": "avelino/awesome-go",
+      "name": "awesome-go",
+      "full_name": "avelino/awesome-go",
+      "html_url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "stars": 198350,
+      "forks": 13905,
+      "stars_today": 219,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "avelino",
+        "avatar": "https://github.com/avelino.png",
+        "url": "https://github.com/avelino"
+      }
+    },
+    {
+      "id": "tt-a1i/archify",
+      "name": "archify",
+      "full_name": "tt-a1i/archify",
+      "html_url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 105955,
+      "forks": 7323,
+      "stars_today": 712,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "tt-a1i",
+        "avatar": "https://github.com/tt-a1i.png",
+        "url": "https://github.com/tt-a1i"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1211139949/3452b694-f45d-465c-9ef4-9632ea5582c9"
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 8805,
+      "forks": 1775,
+      "stars_today": 684,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-08T09:00:03.631Z",
+      "last_seen": "2026-12-08T09:00:03.631Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    }
+  ]
+}
