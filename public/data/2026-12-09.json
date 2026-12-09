@@ -1,11 +1,11 @@
 {
   "date": "2026-12-09",
   "since": "daily",
-  "fetched_at": "2026-12-09T09:58:57.155Z",
+  "fetched_at": "2026-12-09T17:00:03.808Z",
   "first_fetched_at": "2026-12-09T09:58:57.155Z",
-  "snapshots": 1,
-  "updated_at": "2026-12-09T09:58:57.155Z",
-  "total_count": 21,
+  "snapshots": 2,
+  "updated_at": "2026-12-09T17:00:03.808Z",
+  "total_count": 27,
   "items": [
     {
       "id": "ChromeDevTools/chrome-devtools-mcp",
@@ -13,18 +13,262 @@
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
-      "stars": 62502,
-      "forks": 5271,
-      "stars_today": 398,
+      "stars": 62802,
+      "forks": 5285,
+      "stars_today": 577,
       "window": "today",
       "language": "TypeScript",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "ChromeDevTools",
         "avatar": "https://github.com/ChromeDevTools.png",
         "url": "https://github.com/ChromeDevTools"
+      }
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 14407,
+      "forks": 1215,
+      "stars_today": 1585,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "magnitudedev",
+        "avatar": "https://github.com/magnitudedev.png",
+        "url": "https://github.com/magnitudedev"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9680,
+      "forks": 1869,
+      "stars_today": 602,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 82768,
+      "forks": 7962,
+      "stars_today": 344,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "unslothai",
+        "avatar": "https://github.com/unslothai.png",
+        "url": "https://github.com/unslothai"
+      }
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsight",
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 68092,
+      "forks": 8178,
+      "stars_today": 1563,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "hindsightai",
+        "avatar": "https://github.com/hindsightai.png",
+        "url": "https://github.com/hindsightai"
+      }
+    },
+    {
+      "id": "ruvnet/ruflo",
+      "name": "ruflo",
+      "full_name": "ruvnet/ruflo",
+      "html_url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "stars": 83712,
+      "forks": 9880,
+      "stars_today": 470,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "ruvnet",
+        "avatar": "https://github.com/ruvnet.png",
+        "url": "https://github.com/ruvnet"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/995029641/095f6349-c2bf-4850-b1bf-87ebfa3091db"
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 35296,
+      "forks": 2436,
+      "stars_today": 175,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "mksglu",
+        "avatar": "https://github.com/mksglu.png",
+        "url": "https://github.com/mksglu"
+      }
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "name": "locally-uncensored",
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars": 6037,
+      "forks": 928,
+      "stars_today": 463,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "PurpleDoubleD",
+        "avatar": "https://github.com/PurpleDoubleD.png",
+        "url": "https://github.com/PurpleDoubleD"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227"
+    },
+    {
+      "id": "langbot-app/LangBot",
+      "name": "LangBot",
+      "full_name": "langbot-app/LangBot",
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "stars": 20452,
+      "forks": 1932,
+      "stars_today": 387,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "langbot-app",
+        "avatar": "https://github.com/langbot-app.png",
+        "url": "https://github.com/langbot-app"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653"
+    },
+    {
+      "id": "ethanplusai/sellbird",
+      "name": "sellbird",
+      "full_name": "ethanplusai/sellbird",
+      "html_url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "stars": 9560,
+      "forks": 1989,
+      "stars_today": 241,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "ethanplusai",
+        "avatar": "https://github.com/ethanplusai.png",
+        "url": "https://github.com/ethanplusai"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1179388779/b77265fd-58b6-4840-94e8-32f7f5d93c4f"
+    },
+    {
+      "id": "rancher/rancher",
+      "name": "rancher",
+      "full_name": "rancher/rancher",
+      "html_url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "stars": 26333,
+      "forks": 3282,
+      "stars_today": 168,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "rancher",
+        "avatar": "https://github.com/rancher.png",
+        "url": "https://github.com/rancher"
+      }
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "name": "ai-money-maker-handbook",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 9526,
+      "forks": 885,
+      "stars_today": 217,
+      "window": "today",
+      "language": "CSS",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T17:00:03.808Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "XiaomingX",
+        "avatar": "https://github.com/XiaomingX.png",
+        "url": "https://github.com/XiaomingX"
+      }
+    },
+    {
+      "id": "elastic/elasticsearch",
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "html_url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars": 79166,
+      "forks": 26182,
+      "stars_today": 196,
+      "window": "today",
+      "language": "Java",
+      "created_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
+      "owner": {
+        "login": "elastic",
+        "avatar": "https://github.com/elastic.png",
+        "url": "https://github.com/elastic"
       }
     },
     {
@@ -40,7 +284,7 @@
       "language": "Go",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "helm",
         "avatar": "https://github.com/helm.png",
@@ -60,33 +304,12 @@
       "language": "Python",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "RinDig",
         "avatar": "https://github.com/RinDig.png",
         "url": "https://github.com/RinDig"
       }
-    },
-    {
-      "id": "ruvnet/ruflo",
-      "name": "ruflo",
-      "full_name": "ruvnet/ruflo",
-      "html_url": "https://github.com/ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 83599,
-      "forks": 9874,
-      "stars_today": 129,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "ruvnet",
-        "avatar": "https://github.com/ruvnet.png",
-        "url": "https://github.com/ruvnet"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/995029641/095f6349-c2bf-4850-b1bf-87ebfa3091db"
     },
     {
       "id": "prettier/prettier",
@@ -101,7 +324,7 @@
       "language": "JavaScript",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "prettier",
         "avatar": "https://github.com/prettier.png",
@@ -122,7 +345,7 @@
       "language": "Go",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "fluxcd",
         "avatar": "https://github.com/fluxcd.png",
@@ -143,7 +366,7 @@
       "language": "Python",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "rohitg00",
         "avatar": "https://github.com/rohitg00.png",
@@ -163,33 +386,13 @@
       "language": "TypeScript",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "thesysdev",
         "avatar": "https://github.com/thesysdev.png",
         "url": "https://github.com/thesysdev"
       },
       "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
-    },
-    {
-      "id": "elastic/elasticsearch",
-      "name": "elasticsearch",
-      "full_name": "elastic/elasticsearch",
-      "html_url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "stars": 79182,
-      "forks": 26182,
-      "stars_today": 18,
-      "window": "today",
-      "language": "Java",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "elastic",
-        "avatar": "https://github.com/elastic.png",
-        "url": "https://github.com/elastic"
-      }
     },
     {
       "id": "nodejs/node",
@@ -204,91 +407,11 @@
       "language": "JavaScript",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "nodejs",
         "avatar": "https://github.com/nodejs.png",
         "url": "https://github.com/nodejs"
-      }
-    },
-    {
-      "id": "magnitudedev/magnitude",
-      "name": "magnitude",
-      "full_name": "magnitudedev/magnitude",
-      "html_url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 13853,
-      "forks": 1167,
-      "stars_today": 1409,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "magnitudedev",
-        "avatar": "https://github.com/magnitudedev.png",
-        "url": "https://github.com/magnitudedev"
-      }
-    },
-    {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "full_name": "BitterSecurity/Decepticon",
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 9438,
-      "forks": 1855,
-      "stars_today": 714,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "BitterSecurity",
-        "avatar": "https://github.com/BitterSecurity.png",
-        "url": "https://github.com/BitterSecurity"
-      }
-    },
-    {
-      "id": "unslothai/unsloth",
-      "name": "unsloth",
-      "full_name": "unslothai/unsloth",
-      "html_url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars": 82657,
-      "forks": 7955,
-      "stars_today": 465,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "unslothai",
-        "avatar": "https://github.com/unslothai.png",
-        "url": "https://github.com/unslothai"
-      }
-    },
-    {
-      "id": "rancher/rancher",
-      "name": "rancher",
-      "full_name": "rancher/rancher",
-      "html_url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "stars": 26287,
-      "forks": 3279,
-      "stars_today": 14,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2026-12-09T00:00:00Z",
-      "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
-      "owner": {
-        "login": "rancher",
-        "avatar": "https://github.com/rancher.png",
-        "url": "https://github.com/rancher"
       }
     },
     {
@@ -304,7 +427,7 @@
       "language": "Go",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "goharbor",
         "avatar": "https://github.com/goharbor.png",
@@ -325,7 +448,7 @@
       "language": "C++",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "zeux",
         "avatar": "https://github.com/zeux.png",
@@ -345,7 +468,7 @@
       "language": "C++",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "jesdga95",
         "avatar": "https://github.com/jesdga95.png",
@@ -365,7 +488,7 @@
       "language": "Go",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "prometheus",
         "avatar": "https://github.com/prometheus.png",
@@ -385,7 +508,7 @@
       "language": "Go",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "grafana",
         "avatar": "https://github.com/grafana.png",
@@ -405,7 +528,7 @@
       "language": "JavaScript",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "jackwener",
         "avatar": "https://github.com/jackwener.png",
@@ -425,7 +548,7 @@
       "language": "Python",
       "created_at": "2026-12-09T00:00:00Z",
       "first_seen": "2026-12-09T09:58:57.155Z",
-      "last_seen": "2026-12-09T09:58:57.155Z",
+      "last_seen": "2026-12-09T17:00:03.808Z",
       "owner": {
         "login": "andrewyng",
         "avatar": "https://github.com/andrewyng.png",
