@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-11",
+  "since": "daily",
+  "fetched_at": "2026-12-11T09:00:02.948Z",
+  "first_fetched_at": "2026-12-11T09:00:02.948Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-11T09:00:02.948Z",
+  "total_count": 12,
+  "items": [
+    {
+      "id": "langbot-app/LangBot",
+      "name": "LangBot",
+      "full_name": "langbot-app/LangBot",
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": 22440,
+      "forks": 2133,
+      "stars_today": 832,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "langbot-app",
+        "avatar": "https://github.com/langbot-app.png",
+        "url": "https://github.com/langbot-app"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653"
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 16977,
+      "forks": 1446,
+      "stars_today": 1741,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "magnitudedev",
+        "avatar": "https://github.com/magnitudedev.png",
+        "url": "https://github.com/magnitudedev"
+      }
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 36042,
+      "forks": 2457,
+      "stars_today": 438,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "mksglu",
+        "avatar": "https://github.com/mksglu.png",
+        "url": "https://github.com/mksglu"
+      }
+    },
+    {
+      "id": "forcedotcom/sf-skills",
+      "name": "sf-skills",
+      "full_name": "forcedotcom/sf-skills",
+      "html_url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": 1421,
+      "forks": 489,
+      "stars_today": 6,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "forcedotcom",
+        "avatar": "https://github.com/forcedotcom.png",
+        "url": "https://github.com/forcedotcom"
+      }
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 270483,
+      "forks": 61799,
+      "stars_today": 384,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "NousResearch",
+        "avatar": "https://github.com/NousResearch.png",
+        "url": "https://github.com/NousResearch"
+      }
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsight",
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 70018,
+      "forks": 8514,
+      "stars_today": 2235,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "hindsightai",
+        "avatar": "https://github.com/hindsightai.png",
+        "url": "https://github.com/hindsightai"
+      }
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "name": "ai-money-maker-handbook",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 11624,
+      "forks": 1074,
+      "stars_today": 1184,
+      "window": "today",
+      "language": "CSS",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "XiaomingX",
+        "avatar": "https://github.com/XiaomingX.png",
+        "url": "https://github.com/XiaomingX"
+      }
+    },
+    {
+      "id": "zed-industries/gpui",
+      "name": "gpui",
+      "full_name": "zed-industries/gpui",
+      "html_url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 4944,
+      "forks": 183,
+      "stars_today": 948,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "zed-industries",
+        "avatar": "https://github.com/zed-industries.png",
+        "url": "https://github.com/zed-industries"
+      }
+    },
+    {
+      "id": "koala73/worldmonitor",
+      "name": "worldmonitor",
+      "full_name": "koala73/worldmonitor",
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 92549,
+      "forks": 14513,
+      "stars_today": 239,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "koala73",
+        "avatar": "https://github.com/koala73.png",
+        "url": "https://github.com/koala73"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417"
+    },
+    {
+      "id": "MiniMax-AI/minimax-code",
+      "name": "minimax-code",
+      "full_name": "MiniMax-AI/minimax-code",
+      "html_url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": 3152,
+      "forks": 428,
+      "stars_today": 201,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "MiniMax-AI",
+        "avatar": "https://github.com/MiniMax-AI.png",
+        "url": "https://github.com/MiniMax-AI"
+      }
+    },
+    {
+      "id": "elastic/elasticsearch",
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "html_url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars": 79480,
+      "forks": 26252,
+      "stars_today": 238,
+      "window": "today",
+      "language": "Java",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "elastic",
+        "avatar": "https://github.com/elastic.png",
+        "url": "https://github.com/elastic"
+      }
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "name": "locally-uncensored",
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars": 7739,
+      "forks": 1100,
+      "stars_today": 1102,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T09:00:02.948Z",
+      "owner": {
+        "login": "PurpleDoubleD",
+        "avatar": "https://github.com/PurpleDoubleD.png",
+        "url": "https://github.com/PurpleDoubleD"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227"
+    }
+  ]
+}
