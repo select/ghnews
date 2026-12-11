@@ -1,32 +1,314 @@
 {
   "date": "2026-12-11",
   "since": "daily",
-  "fetched_at": "2026-12-11T09:45:13.440Z",
-  "first_fetched_at": "2026-12-11T09:00:02.948Z",
-  "snapshots": 2,
-  "updated_at": "2026-12-11T09:45:13.440Z",
-  "total_count": 12,
+  "fetched_at": "2026-12-11T17:00:03.937Z",
+  "first_fetched_at": "2026-12-11T09:45:13.440Z",
+  "snapshots": 3,
+  "updated_at": "2026-12-11T17:00:03.937Z",
+  "total_count": 19,
   "items": [
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 36392,
+      "forks": 2472,
+      "stars_today": 469,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "mksglu",
+        "avatar": "https://github.com/mksglu.png",
+        "url": "https://github.com/mksglu"
+      }
+    },
+    {
+      "id": "cloudflare/security-audit-skill",
+      "name": "security-audit-skill",
+      "full_name": "cloudflare/security-audit-skill",
+      "html_url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 84786,
+      "forks": 5832,
+      "stars_today": 453,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "cloudflare",
+        "avatar": "https://github.com/cloudflare.png",
+        "url": "https://github.com/cloudflare"
+      }
+    },
     {
       "id": "langbot-app/LangBot",
       "name": "LangBot",
       "full_name": "langbot-app/LangBot",
       "html_url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "stars": 22504,
-      "forks": 2135,
-      "stars_today": 832,
+      "stars": 22830,
+      "forks": 2184,
+      "stars_today": 1555,
       "window": "today",
       "language": "Python",
       "created_at": "2026-12-11T00:00:00Z",
       "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
       "owner": {
         "login": "langbot-app",
         "avatar": "https://github.com/langbot-app.png",
         "url": "https://github.com/langbot-app"
       },
       "banner_url": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653"
+    },
+    {
+      "id": "koala73/worldmonitor",
+      "name": "worldmonitor",
+      "full_name": "koala73/worldmonitor",
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 92784,
+      "forks": 14555,
+      "stars_today": 673,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "koala73",
+        "avatar": "https://github.com/koala73.png",
+        "url": "https://github.com/koala73"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417"
+    },
+    {
+      "id": "KKKKhazix/khazix-skills",
+      "name": "khazix-skills",
+      "full_name": "KKKKhazix/khazix-skills",
+      "html_url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": 23391,
+      "forks": 2460,
+      "stars_today": 175,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "KKKKhazix",
+        "avatar": "https://github.com/KKKKhazix.png",
+        "url": "https://github.com/KKKKhazix"
+      }
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "name": "hindsight",
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 70601,
+      "forks": 8662,
+      "stars_today": 1288,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "hindsightai",
+        "avatar": "https://github.com/hindsightai.png",
+        "url": "https://github.com/hindsightai"
+      }
+    },
+    {
+      "id": "forcedotcom/sf-skills",
+      "name": "sf-skills",
+      "full_name": "forcedotcom/sf-skills",
+      "html_url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": 1463,
+      "forks": 513,
+      "stars_today": 213,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "forcedotcom",
+        "avatar": "https://github.com/forcedotcom.png",
+        "url": "https://github.com/forcedotcom"
+      }
+    },
+    {
+      "id": "MiniMax-AI/minimax-code",
+      "name": "minimax-code",
+      "full_name": "MiniMax-AI/minimax-code",
+      "html_url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": 3269,
+      "forks": 469,
+      "stars_today": 413,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "MiniMax-AI",
+        "avatar": "https://github.com/MiniMax-AI.png",
+        "url": "https://github.com/MiniMax-AI"
+      }
+    },
+    {
+      "id": "MervinPraison/PraisonAI",
+      "name": "PraisonAI",
+      "full_name": "MervinPraison/PraisonAI",
+      "html_url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": 9984,
+      "forks": 1725,
+      "stars_today": 24,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "MervinPraison",
+        "avatar": "https://github.com/MervinPraison.png",
+        "url": "https://github.com/MervinPraison"
+      }
+    },
+    {
+      "id": "DietrichGebert/ponytail",
+      "name": "ponytail",
+      "full_name": "DietrichGebert/ponytail",
+      "html_url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 209091,
+      "forks": 12175,
+      "stars_today": 645,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "DietrichGebert",
+        "avatar": "https://github.com/DietrichGebert.png",
+        "url": "https://github.com/DietrichGebert"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6"
+    },
+    {
+      "id": "weave-os/router",
+      "name": "router",
+      "full_name": "weave-os/router",
+      "html_url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars": 5926,
+      "forks": 301,
+      "stars_today": 93,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "weave-os",
+        "avatar": "https://github.com/weave-os.png",
+        "url": "https://github.com/weave-os"
+      }
+    },
+    {
+      "id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "name": "PathOfBuilding-PoE2",
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "stars": 2060,
+      "forks": 587,
+      "stars_today": 47,
+      "window": "today",
+      "language": "Lua",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "PathOfBuildingCommunity",
+        "avatar": "https://github.com/PathOfBuildingCommunity.png",
+        "url": "https://github.com/PathOfBuildingCommunity"
+      }
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "name": "ai-money-maker-handbook",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 11979,
+      "forks": 1108,
+      "stars_today": 1312,
+      "window": "today",
+      "language": "CSS",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "XiaomingX",
+        "avatar": "https://github.com/XiaomingX.png",
+        "url": "https://github.com/XiaomingX"
+      }
+    },
+    {
+      "id": "zed-industries/gpui",
+      "name": "gpui",
+      "full_name": "zed-industries/gpui",
+      "html_url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 5232,
+      "forks": 227,
+      "stars_today": 1078,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T09:00:02.948Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "zed-industries",
+        "avatar": "https://github.com/zed-industries.png",
+        "url": "https://github.com/zed-industries"
+      }
+    },
+    {
+      "id": "xtool-org/xtool",
+      "name": "xtool",
+      "full_name": "xtool-org/xtool",
+      "html_url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "stars": 17307,
+      "forks": 1155,
+      "stars_today": 531,
+      "window": "today",
+      "language": "Swift",
+      "created_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T17:00:03.937Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
+      "owner": {
+        "login": "xtool-org",
+        "avatar": "https://github.com/xtool-org.png",
+        "url": "https://github.com/xtool-org"
+      }
     },
     {
       "id": "magnitudedev/magnitude",
@@ -41,51 +323,11 @@
       "language": "Rust",
       "created_at": "2026-12-11T00:00:00Z",
       "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
       "owner": {
         "login": "magnitudedev",
         "avatar": "https://github.com/magnitudedev.png",
         "url": "https://github.com/magnitudedev"
-      }
-    },
-    {
-      "id": "mksglu/context-mode",
-      "name": "context-mode",
-      "full_name": "mksglu/context-mode",
-      "html_url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 36059,
-      "forks": 2457,
-      "stars_today": 438,
-      "window": "today",
-      "language": "JavaScript",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "mksglu",
-        "avatar": "https://github.com/mksglu.png",
-        "url": "https://github.com/mksglu"
-      }
-    },
-    {
-      "id": "forcedotcom/sf-skills",
-      "name": "sf-skills",
-      "full_name": "forcedotcom/sf-skills",
-      "html_url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "stars": 1428,
-      "forks": 489,
-      "stars_today": 6,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "forcedotcom",
-        "avatar": "https://github.com/forcedotcom.png",
-        "url": "https://github.com/forcedotcom"
       }
     },
     {
@@ -101,112 +343,11 @@
       "language": "Python",
       "created_at": "2026-12-11T00:00:00Z",
       "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
       "owner": {
         "login": "NousResearch",
         "avatar": "https://github.com/NousResearch.png",
         "url": "https://github.com/NousResearch"
-      }
-    },
-    {
-      "id": "hindsightai/hindsight",
-      "name": "hindsight",
-      "full_name": "hindsightai/hindsight",
-      "html_url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "stars": 70065,
-      "forks": 8521,
-      "stars_today": 2235,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "hindsightai",
-        "avatar": "https://github.com/hindsightai.png",
-        "url": "https://github.com/hindsightai"
-      }
-    },
-    {
-      "id": "XiaomingX/ai-money-maker-handbook",
-      "name": "ai-money-maker-handbook",
-      "full_name": "XiaomingX/ai-money-maker-handbook",
-      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "stars": 11691,
-      "forks": 1077,
-      "stars_today": 1184,
-      "window": "today",
-      "language": "CSS",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "XiaomingX",
-        "avatar": "https://github.com/XiaomingX.png",
-        "url": "https://github.com/XiaomingX"
-      }
-    },
-    {
-      "id": "zed-industries/gpui",
-      "name": "gpui",
-      "full_name": "zed-industries/gpui",
-      "html_url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "stars": 4981,
-      "forks": 185,
-      "stars_today": 948,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "zed-industries",
-        "avatar": "https://github.com/zed-industries.png",
-        "url": "https://github.com/zed-industries"
-      }
-    },
-    {
-      "id": "koala73/worldmonitor",
-      "name": "worldmonitor",
-      "full_name": "koala73/worldmonitor",
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 92576,
-      "forks": 14514,
-      "stars_today": 239,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "koala73",
-        "avatar": "https://github.com/koala73.png",
-        "url": "https://github.com/koala73"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417"
-    },
-    {
-      "id": "MiniMax-AI/minimax-code",
-      "name": "minimax-code",
-      "full_name": "MiniMax-AI/minimax-code",
-      "html_url": "https://github.com/MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "stars": 3175,
-      "forks": 428,
-      "stars_today": 201,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-11T00:00:00Z",
-      "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
-      "owner": {
-        "login": "MiniMax-AI",
-        "avatar": "https://github.com/MiniMax-AI.png",
-        "url": "https://github.com/MiniMax-AI"
       }
     },
     {
@@ -222,7 +363,7 @@
       "language": "Java",
       "created_at": "2026-12-11T00:00:00Z",
       "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
       "owner": {
         "login": "elastic",
         "avatar": "https://github.com/elastic.png",
@@ -242,7 +383,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-11T00:00:00Z",
       "first_seen": "2026-12-11T09:00:02.948Z",
-      "last_seen": "2026-12-11T09:45:13.440Z",
+      "last_seen": "2026-12-11T17:00:03.937Z",
       "owner": {
         "login": "PurpleDoubleD",
         "avatar": "https://github.com/PurpleDoubleD.png",
