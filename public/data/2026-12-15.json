@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-15",
+  "since": "daily",
+  "fetched_at": "2026-12-15T09:00:03.701Z",
+  "first_fetched_at": "2026-12-15T09:00:03.701Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-15T09:00:03.701Z",
+  "total_count": 13,
+  "items": [
+    {
+      "id": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "html_url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 105378,
+      "forks": 9992,
+      "stars_today": 1514,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "heygen-com",
+        "avatar": "https://github.com/heygen-com.png",
+        "url": "https://github.com/heygen-com"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375"
+    },
+    {
+      "id": "mksglu/context-mode",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 40687,
+      "forks": 2690,
+      "stars_today": 1527,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "mksglu",
+        "avatar": "https://github.com/mksglu.png",
+        "url": "https://github.com/mksglu"
+      }
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "html_url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": 5210,
+      "forks": 710,
+      "stars_today": 768,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "abhinavxd",
+        "avatar": "https://github.com/abhinavxd.png",
+        "url": "https://github.com/abhinavxd"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/799527113/d21af0b8-e510-4dc9-becd-5f8ae3cefa4e"
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "html_url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 13342,
+      "forks": 2526,
+      "stars_today": 85,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "horizon-rust",
+        "avatar": "https://github.com/horizon-rust.png",
+        "url": "https://github.com/horizon-rust"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238"
+    },
+    {
+      "id": "openai/skills",
+      "name": "skills",
+      "full_name": "openai/skills",
+      "html_url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "stars": 30064,
+      "forks": 2240,
+      "stars_today": 95,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "openai",
+        "avatar": "https://github.com/openai.png",
+        "url": "https://github.com/openai"
+      }
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "name": "free-claude-code",
+      "full_name": "Alishahryar1/free-claude-code",
+      "html_url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": 80260,
+      "forks": 12461,
+      "stars_today": 496,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "Alishahryar1",
+        "avatar": "https://github.com/Alishahryar1.png",
+        "url": "https://github.com/Alishahryar1"
+      }
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "html_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 16165,
+      "forks": 1885,
+      "stars_today": 3377,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "twobirdsfly",
+        "avatar": "https://github.com/twobirdsfly.png",
+        "url": "https://github.com/twobirdsfly"
+      }
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": 40963,
+      "forks": 2946,
+      "stars_today": 547,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "AlexsJones",
+        "avatar": "https://github.com/AlexsJones.png",
+        "url": "https://github.com/AlexsJones"
+      }
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "html_url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 54303,
+      "forks": 6647,
+      "stars_today": 673,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "KeygraphHQ",
+        "avatar": "https://github.com/KeygraphHQ.png",
+        "url": "https://github.com/KeygraphHQ"
+      }
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 272507,
+      "forks": 62478,
+      "stars_today": 671,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "NousResearch",
+        "avatar": "https://github.com/NousResearch.png",
+        "url": "https://github.com/NousResearch"
+      }
+    },
+    {
+      "id": "qbittorrent/qBittorrent",
+      "name": "qBittorrent",
+      "full_name": "qbittorrent/qBittorrent",
+      "html_url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "stars": 42716,
+      "forks": 5166,
+      "stars_today": 45,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "qbittorrent",
+        "avatar": "https://github.com/qbittorrent.png",
+        "url": "https://github.com/qbittorrent"
+      }
+    },
+    {
+      "id": "openai/openai-cookbook",
+      "name": "openai-cookbook",
+      "full_name": "openai/openai-cookbook",
+      "html_url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "stars": 78283,
+      "forks": 13260,
+      "stars_today": 61,
+      "window": "today",
+      "language": "Jupyter Notebook",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "openai",
+        "avatar": "https://github.com/openai.png",
+        "url": "https://github.com/openai"
+      }
+    },
+    {
+      "id": "Genymobile/scrcpy",
+      "name": "scrcpy",
+      "full_name": "Genymobile/scrcpy",
+      "html_url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "stars": 158061,
+      "forks": 14529,
+      "stars_today": 174,
+      "window": "today",
+      "language": "C",
+      "created_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T09:00:03.701Z",
+      "last_seen": "2026-12-15T09:00:03.701Z",
+      "owner": {
+        "login": "Genymobile",
+        "avatar": "https://github.com/Genymobile.png",
+        "url": "https://github.com/Genymobile"
+      }
+    }
+  ]
+}
