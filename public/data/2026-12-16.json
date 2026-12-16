@@ -1,30 +1,50 @@
 {
   "date": "2026-12-16",
   "since": "daily",
-  "fetched_at": "2026-12-16T09:00:03.023Z",
-  "first_fetched_at": "2026-12-16T08:58:42.957Z",
-  "snapshots": 2,
-  "updated_at": "2026-12-16T09:00:03.023Z",
-  "total_count": 11,
+  "fetched_at": "2026-12-16T17:00:08.883Z",
+  "first_fetched_at": "2026-12-16T09:00:03.023Z",
+  "snapshots": 3,
+  "updated_at": "2026-12-16T17:00:08.883Z",
+  "total_count": 17,
   "items": [
     {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "full_name": "BitterSecurity/Decepticon",
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 16916,
-      "forks": 2995,
-      "stars_today": 1685,
+      "id": "openai/plugins",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "html_url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": 9769,
+      "forks": 1241,
+      "stars_today": 621,
       "window": "today",
-      "language": "Python",
+      "language": "JavaScript",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
-        "login": "BitterSecurity",
-        "avatar": "https://github.com/BitterSecurity.png",
-        "url": "https://github.com/BitterSecurity"
+        "login": "openai",
+        "avatar": "https://github.com/openai.png",
+        "url": "https://github.com/openai"
+      }
+    },
+    {
+      "id": "danieldaeschle/rusty-teams",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "html_url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": 2420,
+      "forks": 277,
+      "stars_today": 830,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T08:58:42.957Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "danieldaeschle",
+        "avatar": "https://github.com/danieldaeschle.png",
+        "url": "https://github.com/danieldaeschle"
       }
     },
     {
@@ -33,20 +53,203 @@
       "full_name": "heygen-com/hyperframes",
       "html_url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 107548,
-      "forks": 10145,
-      "stars_today": 3193,
+      "stars": 108175,
+      "forks": 10193,
+      "stars_today": 2126,
       "window": "today",
       "language": "TypeScript",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "heygen-com",
         "avatar": "https://github.com/heygen-com.png",
         "url": "https://github.com/heygen-com"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375"
+    },
+    {
+      "id": "shanraisshan/claude-code-best-practice",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 70950,
+      "forks": 7006,
+      "stars_today": 899,
+      "window": "today",
+      "language": "HTML",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "shanraisshan",
+        "avatar": "https://github.com/shanraisshan.png",
+        "url": "https://github.com/shanraisshan"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59"
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 349310,
+      "forks": 29672,
+      "stars_today": 1313,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T08:58:42.957Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "mattpocock",
+        "avatar": "https://github.com/mattpocock.png",
+        "url": "https://github.com/mattpocock"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 17478,
+      "forks": 3092,
+      "stars_today": 2615,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T08:58:42.957Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    },
+    {
+      "id": "Zaneris/passenger",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "html_url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "stars": 1781,
+      "forks": 130,
+      "stars_today": 521,
+      "window": "today",
+      "language": "C#",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "Zaneris",
+        "avatar": "https://github.com/Zaneris.png",
+        "url": "https://github.com/Zaneris"
+      }
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "html_url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 14641,
+      "forks": 2593,
+      "stars_today": 1040,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T08:58:42.957Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "horizon-rust",
+        "avatar": "https://github.com/horizon-rust.png",
+        "url": "https://github.com/horizon-rust"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238"
+    },
+    {
+      "id": "jamwithai/production-agentic-rag-course",
+      "name": "production-agentic-rag-course",
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "html_url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "stars": 10785,
+      "forks": 2343,
+      "stars_today": 170,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "jamwithai",
+        "avatar": "https://github.com/jamwithai.png",
+        "url": "https://github.com/jamwithai"
+      }
+    },
+    {
+      "id": "vllm-project/vllm-ascend",
+      "name": "vllm-ascend",
+      "full_name": "vllm-project/vllm-ascend",
+      "html_url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": 3325,
+      "forks": 3053,
+      "stars_today": 6,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "vllm-project",
+        "avatar": "https://github.com/vllm-project.png",
+        "url": "https://github.com/vllm-project"
+      }
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "html_url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 40376,
+      "forks": 1054,
+      "stars_today": 77,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "aquasecurity",
+        "avatar": "https://github.com/aquasecurity.png",
+        "url": "https://github.com/aquasecurity"
+      }
+    },
+    {
+      "id": "gofiber/fiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "html_url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "stars": 40577,
+      "forks": 2292,
+      "stars_today": 124,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-16T17:00:08.883Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
+      "owner": {
+        "login": "gofiber",
+        "avatar": "https://github.com/gofiber.png",
+        "url": "https://github.com/gofiber"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
     },
     {
       "id": "NousResearch/hermes-agent",
@@ -61,33 +264,12 @@
       "language": "Python",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "NousResearch",
         "avatar": "https://github.com/NousResearch.png",
         "url": "https://github.com/NousResearch"
       }
-    },
-    {
-      "id": "horizon-rust/horizon",
-      "name": "horizon",
-      "full_name": "horizon-rust/horizon",
-      "html_url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "stars": 14344,
-      "forks": 2579,
-      "stars_today": 1216,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-16T00:00:00Z",
-      "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
-      "owner": {
-        "login": "horizon-rust",
-        "avatar": "https://github.com/horizon-rust.png",
-        "url": "https://github.com/horizon-rust"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238"
     },
     {
       "id": "twobirdsfly/Hentai-Park",
@@ -102,7 +284,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "twobirdsfly",
         "avatar": "https://github.com/twobirdsfly.png",
@@ -122,7 +304,7 @@
       "language": "Shell",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "obra",
         "avatar": "https://github.com/obra.png",
@@ -142,7 +324,7 @@
       "language": "JavaScript",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "mksglu",
         "avatar": "https://github.com/mksglu.png",
@@ -162,71 +344,11 @@
       "language": "Python",
       "created_at": "2026-12-16T00:00:00Z",
       "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
+      "last_seen": "2026-12-16T17:00:08.883Z",
       "owner": {
         "login": "shiyu-coder",
         "avatar": "https://github.com/shiyu-coder.png",
         "url": "https://github.com/shiyu-coder"
-      }
-    },
-    {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "full_name": "mattpocock/skills",
-      "html_url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 348806,
-      "forks": 29628,
-      "stars_today": 953,
-      "window": "today",
-      "language": "Shell",
-      "created_at": "2026-12-16T00:00:00Z",
-      "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
-      "owner": {
-        "login": "mattpocock",
-        "avatar": "https://github.com/mattpocock.png",
-        "url": "https://github.com/mattpocock"
-      }
-    },
-    {
-      "id": "danieldaeschle/rusty-teams",
-      "name": "rusty-teams",
-      "full_name": "danieldaeschle/rusty-teams",
-      "html_url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "stars": 2129,
-      "forks": 245,
-      "stars_today": 621,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-16T00:00:00Z",
-      "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
-      "owner": {
-        "login": "danieldaeschle",
-        "avatar": "https://github.com/danieldaeschle.png",
-        "url": "https://github.com/danieldaeschle"
-      }
-    },
-    {
-      "id": "openai/plugins",
-      "name": "plugins",
-      "full_name": "openai/plugins",
-      "html_url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 9411,
-      "forks": 1215,
-      "stars_today": 106,
-      "window": "today",
-      "language": "JavaScript",
-      "created_at": "2026-12-16T00:00:00Z",
-      "first_seen": "2026-12-16T08:58:42.957Z",
-      "last_seen": "2026-12-16T09:00:03.023Z",
-      "owner": {
-        "login": "openai",
-        "avatar": "https://github.com/openai.png",
-        "url": "https://github.com/openai"
       }
     }
   ]
