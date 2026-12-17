@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "since": "daily",
-  "fetched_at": "2026-12-17T10:13:26.930Z",
+  "fetched_at": "2026-12-17T17:00:05.687Z",
   "first_fetched_at": "2026-12-17T10:13:26.930Z",
-  "snapshots": 1,
-  "updated_at": "2026-12-17T10:13:26.930Z",
-  "total_count": 12,
+  "snapshots": 2,
+  "updated_at": "2026-12-17T17:00:05.687Z",
+  "total_count": 15,
   "items": [
     {
       "id": "openai/plugins",
@@ -13,18 +13,79 @@
       "full_name": "openai/plugins",
       "html_url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "stars": 10622,
-      "forks": 1296,
-      "stars_today": 620,
+      "stars": 10973,
+      "forks": 1321,
+      "stars_today": 1238,
       "window": "today",
       "language": "JavaScript",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "openai",
         "avatar": "https://github.com/openai.png",
         "url": "https://github.com/openai"
+      }
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 350555,
+      "forks": 29722,
+      "stars_today": 1341,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "mattpocock",
+        "avatar": "https://github.com/mattpocock.png",
+        "url": "https://github.com/mattpocock"
+      }
+    },
+    {
+      "id": "shanraisshan/claude-code-best-practice",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 72197,
+      "forks": 7087,
+      "stars_today": 1270,
+      "window": "today",
+      "language": "HTML",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "shanraisshan",
+        "avatar": "https://github.com/shanraisshan.png",
+        "url": "https://github.com/shanraisshan"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59"
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 5804,
+      "forks": 632,
+      "stars_today": 242,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T17:00:05.687Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "google-gemini",
+        "avatar": "https://github.com/google-gemini.png",
+        "url": "https://github.com/google-gemini"
       }
     },
     {
@@ -33,18 +94,140 @@
       "full_name": "danieldaeschle/rusty-teams",
       "html_url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
-      "stars": 2837,
-      "forks": 304,
-      "stars_today": 825,
+      "stars": 2964,
+      "forks": 318,
+      "stars_today": 669,
       "window": "today",
       "language": "Rust",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "danieldaeschle",
         "avatar": "https://github.com/danieldaeschle.png",
         "url": "https://github.com/danieldaeschle"
+      }
+    },
+    {
+      "id": "gofiber/fiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "html_url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "stars": 40894,
+      "forks": 2247,
+      "stars_today": 388,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "gofiber",
+        "avatar": "https://github.com/gofiber.png",
+        "url": "https://github.com/gofiber"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
+    },
+    {
+      "id": "commaai/openpilot",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "html_url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65124,
+      "forks": 11563,
+      "stars_today": 264,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T17:00:05.687Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "commaai",
+        "avatar": "https://github.com/commaai.png",
+        "url": "https://github.com/commaai"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "html_url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 40731,
+      "forks": 1077,
+      "stars_today": 366,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "aquasecurity",
+        "avatar": "https://github.com/aquasecurity.png",
+        "url": "https://github.com/aquasecurity"
+      }
+    },
+    {
+      "id": "Zaneris/passenger",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "html_url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "stars": 2092,
+      "forks": 148,
+      "stars_today": 388,
+      "window": "today",
+      "language": "C#",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "Zaneris",
+        "avatar": "https://github.com/Zaneris.png",
+        "url": "https://github.com/Zaneris"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 18842,
+      "forks": 3212,
+      "stars_today": 1432,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    },
+    {
+      "id": "obra/superpowers",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 339606,
+      "forks": 30240,
+      "stars_today": 576,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2026-12-17T00:00:00Z",
+      "first_seen": "2026-12-17T17:00:05.687Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
+      "owner": {
+        "login": "obra",
+        "avatar": "https://github.com/obra.png",
+        "url": "https://github.com/obra"
       }
     },
     {
@@ -60,94 +243,13 @@
       "language": "TypeScript",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "heygen-com",
         "avatar": "https://github.com/heygen-com.png",
         "url": "https://github.com/heygen-com"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375"
-    },
-    {
-      "id": "shanraisshan/claude-code-best-practice",
-      "name": "claude-code-best-practice",
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 71827,
-      "forks": 7062,
-      "stars_today": 753,
-      "window": "today",
-      "language": "HTML",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "shanraisshan",
-        "avatar": "https://github.com/shanraisshan.png",
-        "url": "https://github.com/shanraisshan"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59"
-    },
-    {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "full_name": "mattpocock/skills",
-      "html_url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 350167,
-      "forks": 29697,
-      "stars_today": 1313,
-      "window": "today",
-      "language": "Shell",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "mattpocock",
-        "avatar": "https://github.com/mattpocock.png",
-        "url": "https://github.com/mattpocock"
-      }
-    },
-    {
-      "id": "BitterSecurity/Decepticon",
-      "name": "Decepticon",
-      "full_name": "BitterSecurity/Decepticon",
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 18481,
-      "forks": 3171,
-      "stars_today": 2614,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "BitterSecurity",
-        "avatar": "https://github.com/BitterSecurity.png",
-        "url": "https://github.com/BitterSecurity"
-      }
-    },
-    {
-      "id": "Zaneris/passenger",
-      "name": "passenger",
-      "full_name": "Zaneris/passenger",
-      "html_url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "stars": 2024,
-      "forks": 145,
-      "stars_today": 523,
-      "window": "today",
-      "language": "C#",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "Zaneris",
-        "avatar": "https://github.com/Zaneris.png",
-        "url": "https://github.com/Zaneris"
-      }
     },
     {
       "id": "horizon-rust/horizon",
@@ -162,7 +264,7 @@
       "language": "Rust",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "horizon-rust",
         "avatar": "https://github.com/horizon-rust.png",
@@ -183,7 +285,7 @@
       "language": "Python",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "jamwithai",
         "avatar": "https://github.com/jamwithai.png",
@@ -203,53 +305,12 @@
       "language": "Python",
       "created_at": "2026-12-17T00:00:00Z",
       "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
+      "last_seen": "2026-12-17T17:00:05.687Z",
       "owner": {
         "login": "vllm-project",
         "avatar": "https://github.com/vllm-project.png",
         "url": "https://github.com/vllm-project"
       }
-    },
-    {
-      "id": "aquasecurity/trivy",
-      "name": "trivy",
-      "full_name": "aquasecurity/trivy",
-      "html_url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 40642,
-      "forks": 1077,
-      "stars_today": 48,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "aquasecurity",
-        "avatar": "https://github.com/aquasecurity.png",
-        "url": "https://github.com/aquasecurity"
-      }
-    },
-    {
-      "id": "gofiber/fiber",
-      "name": "fiber",
-      "full_name": "gofiber/fiber",
-      "html_url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "stars": 40820,
-      "forks": 2243,
-      "stars_today": 33,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2026-12-17T00:00:00Z",
-      "first_seen": "2026-12-17T10:13:26.930Z",
-      "last_seen": "2026-12-17T10:13:26.930Z",
-      "owner": {
-        "login": "gofiber",
-        "avatar": "https://github.com/gofiber.png",
-        "url": "https://github.com/gofiber"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
     }
   ]
 }
