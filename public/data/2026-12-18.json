@@ -1,46 +1,26 @@
 {
   "date": "2026-12-18",
   "since": "daily",
-  "fetched_at": "2026-12-18T09:20:05.589Z",
-  "first_fetched_at": "2026-12-18T09:00:04.336Z",
-  "snapshots": 2,
-  "updated_at": "2026-12-18T09:20:05.589Z",
-  "total_count": 11,
+  "fetched_at": "2026-12-18T17:00:09.949Z",
+  "first_fetched_at": "2026-12-18T09:20:05.589Z",
+  "snapshots": 3,
+  "updated_at": "2026-12-18T17:00:09.949Z",
+  "total_count": 17,
   "items": [
-    {
-      "id": "openai/plugins",
-      "name": "plugins",
-      "full_name": "openai/plugins",
-      "html_url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 11696,
-      "forks": 1382,
-      "stars_today": 1248,
-      "window": "today",
-      "language": "JavaScript",
-      "created_at": "2026-12-18T00:00:00Z",
-      "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
-      "owner": {
-        "login": "openai",
-        "avatar": "https://github.com/openai.png",
-        "url": "https://github.com/openai"
-      }
-    },
     {
       "id": "mattpocock/skills",
       "name": "skills",
       "full_name": "mattpocock/skills",
       "html_url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 351342,
-      "forks": 29785,
-      "stars_today": 1347,
+      "stars": 351789,
+      "forks": 29826,
+      "stars_today": 1242,
       "window": "today",
       "language": "Shell",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "mattpocock",
         "avatar": "https://github.com/mattpocock.png",
@@ -48,19 +28,120 @@
       }
     },
     {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 3642,
+      "forks": 257,
+      "stars_today": 768,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "Leonxlnx",
+        "avatar": "https://github.com/Leonxlnx.png",
+        "url": "https://github.com/Leonxlnx"
+      }
+    },
+    {
+      "id": "openai/plugins",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "html_url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": 11879,
+      "forks": 1397,
+      "stars_today": 1117,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T09:00:04.336Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "openai",
+        "avatar": "https://github.com/openai.png",
+        "url": "https://github.com/openai"
+      }
+    },
+    {
+      "id": "php/php-src",
+      "name": "php-src",
+      "full_name": "php/php-src",
+      "html_url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "stars": 41957,
+      "forks": 8562,
+      "stars_today": 41,
+      "window": "today",
+      "language": "C",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "php",
+        "avatar": "https://github.com/php.png",
+        "url": "https://github.com/php"
+      }
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6457,
+      "forks": 670,
+      "stars_today": 711,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T09:00:04.336Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "google-gemini",
+        "avatar": "https://github.com/google-gemini.png",
+        "url": "https://github.com/google-gemini"
+      }
+    },
+    {
+      "id": "commaai/openpilot",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "html_url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65722,
+      "forks": 11607,
+      "stars_today": 715,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T09:00:04.336Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "commaai",
+        "avatar": "https://github.com/commaai.png",
+        "url": "https://github.com/commaai"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
+    },
+    {
       "id": "shanraisshan/claude-code-best-practice",
       "name": "claude-code-best-practice",
       "full_name": "shanraisshan/claude-code-best-practice",
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 72946,
-      "forks": 7120,
-      "stars_today": 1265,
+      "stars": 73268,
+      "forks": 7132,
+      "stars_today": 1179,
       "window": "today",
       "language": "HTML",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "shanraisshan",
         "avatar": "https://github.com/shanraisshan.png",
@@ -69,23 +150,125 @@
       "banner_url": "https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59"
     },
     {
-      "id": "google-gemini/gemini-skills",
-      "name": "gemini-skills",
-      "full_name": "google-gemini/gemini-skills",
-      "html_url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6260,
-      "forks": 661,
-      "stars_today": 265,
+      "id": "obra/superpowers",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 340270,
+      "forks": 30291,
+      "stars_today": 715,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T09:00:04.336Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "obra",
+        "avatar": "https://github.com/obra.png",
+        "url": "https://github.com/obra"
+      }
+    },
+    {
+      "id": "unitycatalog/unitycatalog",
+      "name": "unitycatalog",
+      "full_name": "unitycatalog/unitycatalog",
+      "html_url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "stars": 3860,
+      "forks": 748,
+      "stars_today": 112,
+      "window": "today",
+      "language": "Java",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "unitycatalog",
+        "avatar": "https://github.com/unitycatalog.png",
+        "url": "https://github.com/unitycatalog"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/814708478/79151359-cc10-4864-944c-50cc0fd65543"
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 10388,
+      "forks": 879,
+      "stars_today": 16,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "fastrepl",
+        "avatar": "https://github.com/fastrepl.png",
+        "url": "https://github.com/fastrepl"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2"
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "html_url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 41029,
+      "forks": 1086,
+      "stars_today": 320,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T09:00:04.336Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "aquasecurity",
+        "avatar": "https://github.com/aquasecurity.png",
+        "url": "https://github.com/aquasecurity"
+      }
+    },
+    {
+      "id": "vllm-project/vllm-ascend",
+      "name": "vllm-ascend",
+      "full_name": "vllm-project/vllm-ascend",
+      "html_url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": 3485,
+      "forks": 3081,
+      "stars_today": 30,
       "window": "today",
       "language": "Python",
       "created_at": "2026-12-18T00:00:00Z",
-      "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
-        "login": "google-gemini",
-        "avatar": "https://github.com/google-gemini.png",
-        "url": "https://github.com/google-gemini"
+        "login": "vllm-project",
+        "avatar": "https://github.com/vllm-project.png",
+        "url": "https://github.com/vllm-project"
+      }
+    },
+    {
+      "id": "NVIDIA/physicsnemo",
+      "name": "physicsnemo",
+      "full_name": "NVIDIA/physicsnemo",
+      "html_url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars": 3737,
+      "forks": 888,
+      "stars_today": 37,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-18T00:00:00Z",
+      "first_seen": "2026-12-18T17:00:09.949Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
+      "owner": {
+        "login": "NVIDIA",
+        "avatar": "https://github.com/NVIDIA.png",
+        "url": "https://github.com/NVIDIA"
       }
     },
     {
@@ -101,7 +284,7 @@
       "language": "Rust",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "danieldaeschle",
         "avatar": "https://github.com/danieldaeschle.png",
@@ -121,54 +304,13 @@
       "language": "Go",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "gofiber",
         "avatar": "https://github.com/gofiber.png",
         "url": "https://github.com/gofiber"
       },
       "banner_url": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
-    },
-    {
-      "id": "commaai/openpilot",
-      "name": "openpilot",
-      "full_name": "commaai/openpilot",
-      "html_url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": 65582,
-      "forks": 11598,
-      "stars_today": 218,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-18T00:00:00Z",
-      "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
-      "owner": {
-        "login": "commaai",
-        "avatar": "https://github.com/commaai.png",
-        "url": "https://github.com/commaai"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177"
-    },
-    {
-      "id": "aquasecurity/trivy",
-      "name": "trivy",
-      "full_name": "aquasecurity/trivy",
-      "html_url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 40943,
-      "forks": 1085,
-      "stars_today": 369,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2026-12-18T00:00:00Z",
-      "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
-      "owner": {
-        "login": "aquasecurity",
-        "avatar": "https://github.com/aquasecurity.png",
-        "url": "https://github.com/aquasecurity"
-      }
     },
     {
       "id": "Zaneris/passenger",
@@ -183,7 +325,7 @@
       "language": "C#",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "Zaneris",
         "avatar": "https://github.com/Zaneris.png",
@@ -203,31 +345,11 @@
       "language": "Python",
       "created_at": "2026-12-18T00:00:00Z",
       "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
+      "last_seen": "2026-12-18T17:00:09.949Z",
       "owner": {
         "login": "BitterSecurity",
         "avatar": "https://github.com/BitterSecurity.png",
         "url": "https://github.com/BitterSecurity"
-      }
-    },
-    {
-      "id": "obra/superpowers",
-      "name": "superpowers",
-      "full_name": "obra/superpowers",
-      "html_url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 340049,
-      "forks": 30275,
-      "stars_today": 571,
-      "window": "today",
-      "language": "Shell",
-      "created_at": "2026-12-18T00:00:00Z",
-      "first_seen": "2026-12-18T09:00:04.336Z",
-      "last_seen": "2026-12-18T09:20:05.589Z",
-      "owner": {
-        "login": "obra",
-        "avatar": "https://github.com/obra.png",
-        "url": "https://github.com/obra"
       }
     }
   ]
