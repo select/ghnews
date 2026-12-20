@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-20",
+  "since": "daily",
+  "fetched_at": "2026-12-20T13:30:37.882Z",
+  "first_fetched_at": "2026-12-20T13:30:37.882Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-20T13:30:37.882Z",
+  "total_count": 14,
+  "items": [
+    {
+      "id": "google/GNM",
+      "name": "GNM",
+      "full_name": "google/GNM",
+      "html_url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 3628,
+      "forks": 338,
+      "stars_today": 1241,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "google",
+        "avatar": "https://github.com/google.png",
+        "url": "https://github.com/google"
+      }
+    },
+    {
+      "id": "HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 621,
+      "forks": 297,
+      "stars_today": 326,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "HiveForensics-AI",
+        "avatar": "https://github.com/HiveForensics-AI.png",
+        "url": "https://github.com/HiveForensics-AI"
+      }
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 6119,
+      "forks": 400,
+      "stars_today": 1368,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "Leonxlnx",
+        "avatar": "https://github.com/Leonxlnx.png",
+        "url": "https://github.com/Leonxlnx"
+      }
+    },
+    {
+      "id": "ag-ui-protocol/ag-ui",
+      "name": "ag-ui",
+      "full_name": "ag-ui-protocol/ag-ui",
+      "html_url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "stars": 23162,
+      "forks": 2055,
+      "stars_today": 94,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "ag-ui-protocol",
+        "avatar": "https://github.com/ag-ui-protocol.png",
+        "url": "https://github.com/ag-ui-protocol"
+      }
+    },
+    {
+      "id": "1jehuang/jcode",
+      "name": "jcode",
+      "full_name": "1jehuang/jcode",
+      "html_url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 22868,
+      "forks": 2707,
+      "stars_today": 180,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "1jehuang",
+        "avatar": "https://github.com/1jehuang.png",
+        "url": "https://github.com/1jehuang"
+      }
+    },
+    {
+      "id": "antirez/ds4",
+      "name": "ds4",
+      "full_name": "antirez/ds4",
+      "html_url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": 24959,
+      "forks": 2453,
+      "stars_today": 202,
+      "window": "today",
+      "language": "C",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "antirez",
+        "avatar": "https://github.com/antirez.png",
+        "url": "https://github.com/antirez"
+      }
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 52482,
+      "forks": 7621,
+      "stars_today": 613,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "sickn33",
+        "avatar": "https://github.com/sickn33.png",
+        "url": "https://github.com/sickn33"
+      }
+    },
+    {
+      "id": "google-research/harness2",
+      "name": "harness2",
+      "full_name": "google-research/harness2",
+      "html_url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars": 30588,
+      "forks": 3054,
+      "stars_today": 357,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "google-research",
+        "avatar": "https://github.com/google-research.png",
+        "url": "https://github.com/google-research"
+      }
+    },
+    {
+      "id": "SnailSploit/Claude-Red",
+      "name": "Claude-Red",
+      "full_name": "SnailSploit/Claude-Red",
+      "html_url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "stars": 12756,
+      "forks": 1831,
+      "stars_today": 191,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "SnailSploit",
+        "avatar": "https://github.com/SnailSploit.png",
+        "url": "https://github.com/SnailSploit"
+      }
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 11380,
+      "forks": 916,
+      "stars_today": 532,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "fastrepl",
+        "avatar": "https://github.com/fastrepl.png",
+        "url": "https://github.com/fastrepl"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2"
+    },
+    {
+      "id": "immich-app/immich",
+      "name": "immich",
+      "full_name": "immich-app/immich",
+      "html_url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 122648,
+      "forks": 7971,
+      "stars_today": 684,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "immich-app",
+        "avatar": "https://github.com/immich-app.png",
+        "url": "https://github.com/immich-app"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd"
+    },
+    {
+      "id": "openhackai/OpenHack",
+      "name": "OpenHack",
+      "full_name": "openhackai/OpenHack",
+      "html_url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 2430,
+      "forks": 477,
+      "stars_today": 512,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "openhackai",
+        "avatar": "https://github.com/openhackai.png",
+        "url": "https://github.com/openhackai"
+      }
+    },
+    {
+      "id": "ZigZagBoi1/V14.00-v14.23-Research",
+      "name": "V14.00-v14.23-Research",
+      "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "html_url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "stars": 851,
+      "forks": 171,
+      "stars_today": 42,
+      "window": "today",
+      "language": "Assembly",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "ZigZagBoi1",
+        "avatar": "https://github.com/ZigZagBoi1.png",
+        "url": "https://github.com/ZigZagBoi1"
+      }
+    },
+    {
+      "id": "debpalash/VoiceStudio",
+      "name": "VoiceStudio",
+      "full_name": "debpalash/VoiceStudio",
+      "html_url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 130793,
+      "forks": 14763,
+      "stars_today": 656,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-20T00:00:00Z",
+      "first_seen": "2026-12-20T13:30:37.882Z",
+      "last_seen": "2026-12-20T13:30:37.882Z",
+      "owner": {
+        "login": "debpalash",
+        "avatar": "https://github.com/debpalash.png",
+        "url": "https://github.com/debpalash"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc"
+    }
+  ]
+}
