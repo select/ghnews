@@ -1,50 +1,30 @@
 {
   "date": "2026-12-22",
   "since": "daily",
-  "fetched_at": "2026-12-22T09:00:03.285Z",
+  "fetched_at": "2026-12-22T17:00:05.468Z",
   "first_fetched_at": "2026-12-22T09:00:03.285Z",
-  "snapshots": 1,
-  "updated_at": "2026-12-22T09:00:03.285Z",
-  "total_count": 17,
+  "snapshots": 2,
+  "updated_at": "2026-12-22T17:00:05.468Z",
+  "total_count": 28,
   "items": [
     {
-      "id": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "full_name": "sickn33/agentic-awesome-skills",
-      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 53857,
-      "forks": 7738,
-      "stars_today": 753,
+      "id": "NVIDIA/NOCA",
+      "name": "NOCA",
+      "full_name": "NVIDIA/NOCA",
+      "html_url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 7940,
+      "forks": 724,
+      "stars_today": 2494,
       "window": "today",
       "language": "Python",
       "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
-        "login": "sickn33",
-        "avatar": "https://github.com/sickn33.png",
-        "url": "https://github.com/sickn33"
-      }
-    },
-    {
-      "id": "Leonxlnx/cinetic",
-      "name": "cinetic",
-      "full_name": "Leonxlnx/cinetic",
-      "html_url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 9617,
-      "forks": 601,
-      "stars_today": 1926,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "Leonxlnx",
-        "avatar": "https://github.com/Leonxlnx.png",
-        "url": "https://github.com/Leonxlnx"
+        "login": "NVIDIA",
+        "avatar": "https://github.com/NVIDIA.png",
+        "url": "https://github.com/NVIDIA"
       }
     },
     {
@@ -53,14 +33,14 @@
       "full_name": "google/GNM",
       "html_url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 7457,
-      "forks": 653,
-      "stars_today": 1839,
+      "stars": 7983,
+      "forks": 715,
+      "stars_today": 2300,
       "window": "today",
       "language": "Python",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "google",
         "avatar": "https://github.com/google.png",
@@ -68,23 +48,388 @@
       }
     },
     {
+      "id": "deepseek-ai/3FS",
+      "name": "3FS",
+      "full_name": "deepseek-ai/3FS",
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12017,
+      "forks": 1288,
+      "stars_today": 568,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "deepseek-ai",
+        "avatar": "https://github.com/deepseek-ai.png",
+        "url": "https://github.com/deepseek-ai"
+      }
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 7338,
+      "forks": 751,
+      "stars_today": 457,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "kalil0321",
+        "avatar": "https://github.com/kalil0321.png",
+        "url": "https://github.com/kalil0321"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959"
+    },
+    {
+      "id": "google/skills",
+      "name": "skills",
+      "full_name": "google/skills",
+      "html_url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26612,
+      "forks": 2229,
+      "stars_today": 109,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "google",
+        "avatar": "https://github.com/google.png",
+        "url": "https://github.com/google"
+      }
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 54127,
+      "forks": 7769,
+      "stars_today": 826,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "sickn33",
+        "avatar": "https://github.com/sickn33.png",
+        "url": "https://github.com/sickn33"
+      }
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "name": "Vibe-Trading",
+      "full_name": "HKUDS/Vibe-Trading",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 42251,
+      "forks": 6742,
+      "stars_today": 829,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "HKUDS",
+        "avatar": "https://github.com/HKUDS.png",
+        "url": "https://github.com/HKUDS"
+      }
+    },
+    {
+      "id": "NVIDIA/garak",
+      "name": "garak",
+      "full_name": "NVIDIA/garak",
+      "html_url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "stars": 12375,
+      "forks": 1868,
+      "stars_today": 1024,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "NVIDIA",
+        "avatar": "https://github.com/NVIDIA.png",
+        "url": "https://github.com/NVIDIA"
+      }
+    },
+    {
+      "id": "google-research/harness2",
+      "name": "harness2",
+      "full_name": "google-research/harness2",
+      "html_url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars": 32132,
+      "forks": 3184,
+      "stars_today": 516,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "google-research",
+        "avatar": "https://github.com/google-research.png",
+        "url": "https://github.com/google-research"
+      }
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "html_url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 59884,
+      "forks": 4647,
+      "stars_today": 55,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "alibaba",
+        "avatar": "https://github.com/alibaba.png",
+        "url": "https://github.com/alibaba"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
+    },
+    {
       "id": "openhackai/OpenHack",
       "name": "OpenHack",
       "full_name": "openhackai/OpenHack",
       "html_url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
-      "stars": 4472,
-      "forks": 709,
-      "stars_today": 1134,
+      "stars": 4738,
+      "forks": 739,
+      "stars_today": 1088,
       "window": "today",
       "language": "TypeScript",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "openhackai",
         "avatar": "https://github.com/openhackai.png",
         "url": "https://github.com/openhackai"
+      }
+    },
+    {
+      "id": "MengTo/Skills",
+      "name": "Skills",
+      "full_name": "MengTo/Skills",
+      "html_url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "stars": 12992,
+      "forks": 1386,
+      "stars_today": 918,
+      "window": "today",
+      "language": "HTML",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "MengTo",
+        "avatar": "https://github.com/MengTo.png",
+        "url": "https://github.com/MengTo"
+      }
+    },
+    {
+      "id": "1jehuang/jcode",
+      "name": "jcode",
+      "full_name": "1jehuang/jcode",
+      "html_url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23670,
+      "forks": 2774,
+      "stars_today": 336,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "1jehuang",
+        "avatar": "https://github.com/1jehuang.png",
+        "url": "https://github.com/1jehuang"
+      }
+    },
+    {
+      "id": "twbs/bootstrap",
+      "name": "bootstrap",
+      "full_name": "twbs/bootstrap",
+      "html_url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "stars": 175309,
+      "forks": 78669,
+      "stars_today": 16,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "twbs",
+        "avatar": "https://github.com/twbs.png",
+        "url": "https://github.com/twbs"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/2126244/e4760ecf-91fe-4225-b714-4672676f8b92"
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 166984,
+      "forks": 17484,
+      "stars_today": 415,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "nextlevelbuilder",
+        "avatar": "https://github.com/nextlevelbuilder.png",
+        "url": "https://github.com/nextlevelbuilder"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 13073,
+      "forks": 995,
+      "stars_today": 803,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "fastrepl",
+        "avatar": "https://github.com/fastrepl.png",
+        "url": "https://github.com/fastrepl"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2"
+    },
+    {
+      "id": "earendil-works/pi",
+      "name": "pi",
+      "full_name": "earendil-works/pi",
+      "html_url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 128410,
+      "forks": 16699,
+      "stars_today": 310,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "earendil-works",
+        "avatar": "https://github.com/earendil-works.png",
+        "url": "https://github.com/earendil-works"
+      }
+    },
+    {
+      "id": "Jakubantalik/transitions.dev",
+      "name": "transitions.dev",
+      "full_name": "Jakubantalik/transitions.dev",
+      "html_url": "https://github.com/Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "stars": 7326,
+      "forks": 352,
+      "stars_today": 110,
+      "window": "today",
+      "language": "HTML",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "Jakubantalik",
+        "avatar": "https://github.com/Jakubantalik.png",
+        "url": "https://github.com/Jakubantalik"
+      }
+    },
+    {
+      "id": "vitejs/vite",
+      "name": "vite",
+      "full_name": "vitejs/vite",
+      "html_url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "stars": 84706,
+      "forks": 9470,
+      "stars_today": 32,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "vitejs",
+        "avatar": "https://github.com/vitejs.png",
+        "url": "https://github.com/vitejs"
+      }
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "full_name": "Leonxlnx/cinetic",
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 10125,
+      "forks": 627,
+      "stars_today": 1932,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "Leonxlnx",
+        "avatar": "https://github.com/Leonxlnx.png",
+        "url": "https://github.com/Leonxlnx"
+      }
+    },
+    {
+      "id": "hacksider/Deep-Live-Cam",
+      "name": "Deep-Live-Cam",
+      "full_name": "hacksider/Deep-Live-Cam",
+      "html_url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 100475,
+      "forks": 14734,
+      "stars_today": 412,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-22T00:00:00Z",
+      "first_seen": "2026-12-22T17:00:05.468Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
+      "owner": {
+        "login": "hacksider",
+        "avatar": "https://github.com/hacksider.png",
+        "url": "https://github.com/hacksider"
       }
     },
     {
@@ -100,74 +445,13 @@
       "language": "Python",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "debpalash",
         "avatar": "https://github.com/debpalash.png",
         "url": "https://github.com/debpalash"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc"
-    },
-    {
-      "id": "fastrepl/anarlog",
-      "name": "anarlog",
-      "full_name": "fastrepl/anarlog",
-      "html_url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 12845,
-      "forks": 985,
-      "stars_today": 793,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "fastrepl",
-        "avatar": "https://github.com/fastrepl.png",
-        "url": "https://github.com/fastrepl"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2"
-    },
-    {
-      "id": "HKUDS/Vibe-Trading",
-      "name": "Vibe-Trading",
-      "full_name": "HKUDS/Vibe-Trading",
-      "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 41996,
-      "forks": 6724,
-      "stars_today": 311,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "HKUDS",
-        "avatar": "https://github.com/HKUDS.png",
-        "url": "https://github.com/HKUDS"
-      }
-    },
-    {
-      "id": "NVIDIA/garak",
-      "name": "garak",
-      "full_name": "NVIDIA/garak",
-      "html_url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "stars": 12173,
-      "forks": 1849,
-      "stars_today": 678,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "NVIDIA",
-        "avatar": "https://github.com/NVIDIA.png",
-        "url": "https://github.com/NVIDIA"
-      }
     },
     {
       "id": "scenario-labs/skills",
@@ -182,7 +466,7 @@
       "language": "Python",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "scenario-labs",
         "avatar": "https://github.com/scenario-labs.png",
@@ -202,31 +486,11 @@
       "language": "JavaScript",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "affaan-m",
         "avatar": "https://github.com/affaan-m.png",
         "url": "https://github.com/affaan-m"
-      }
-    },
-    {
-      "id": "1jehuang/jcode",
-      "name": "jcode",
-      "full_name": "1jehuang/jcode",
-      "html_url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "stars": 23572,
-      "forks": 2768,
-      "stars_today": 442,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "1jehuang",
-        "avatar": "https://github.com/1jehuang.png",
-        "url": "https://github.com/1jehuang"
       }
     },
     {
@@ -242,7 +506,7 @@
       "language": "Go",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "HuskerMinion",
         "avatar": "https://github.com/HuskerMinion.png",
@@ -263,7 +527,7 @@
       "language": "JavaScript",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "HiveForensics-AI",
         "avatar": "https://github.com/HiveForensics-AI.png",
@@ -283,31 +547,11 @@
       "language": "Rust",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "anomalyco",
         "avatar": "https://github.com/anomalyco.png",
         "url": "https://github.com/anomalyco"
-      }
-    },
-    {
-      "id": "deepseek-ai/3FS",
-      "name": "3FS",
-      "full_name": "deepseek-ai/3FS",
-      "html_url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 11853,
-      "forks": 1275,
-      "stars_today": 396,
-      "window": "today",
-      "language": "C++",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "deepseek-ai",
-        "avatar": "https://github.com/deepseek-ai.png",
-        "url": "https://github.com/deepseek-ai"
       }
     },
     {
@@ -323,33 +567,13 @@
       "language": "Python",
       "created_at": "2026-12-22T00:00:00Z",
       "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
+      "last_seen": "2026-12-22T17:00:05.468Z",
       "owner": {
         "login": "ZhuLinsen",
         "avatar": "https://github.com/ZhuLinsen.png",
         "url": "https://github.com/ZhuLinsen"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1131513930/2a028e99-3b90-4290-8381-d86fffbf3332"
-    },
-    {
-      "id": "MengTo/Skills",
-      "name": "Skills",
-      "full_name": "MengTo/Skills",
-      "html_url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "stars": 12762,
-      "forks": 1372,
-      "stars_today": 505,
-      "window": "today",
-      "language": "HTML",
-      "created_at": "2026-12-22T00:00:00Z",
-      "first_seen": "2026-12-22T09:00:03.285Z",
-      "last_seen": "2026-12-22T09:00:03.285Z",
-      "owner": {
-        "login": "MengTo",
-        "avatar": "https://github.com/MengTo.png",
-        "url": "https://github.com/MengTo"
-      }
     }
   ]
 }
