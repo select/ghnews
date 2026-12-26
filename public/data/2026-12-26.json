@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
   "since": "daily",
-  "fetched_at": "2026-12-26T09:00:02.674Z",
-  "first_fetched_at": "2026-12-26T00:23:11.751Z",
-  "snapshots": 2,
-  "updated_at": "2026-12-26T09:00:02.674Z",
-  "total_count": 15,
+  "fetched_at": "2026-12-26T17:00:03.226Z",
+  "first_fetched_at": "2026-12-26T09:00:02.674Z",
+  "snapshots": 3,
+  "updated_at": "2026-12-26T17:00:03.226Z",
+  "total_count": 23,
   "items": [
     {
       "id": "Thysrael/Horizon",
@@ -13,18 +13,304 @@
       "full_name": "Thysrael/Horizon",
       "html_url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "stars": 18594,
-      "forks": 2619,
-      "stars_today": 950,
+      "stars": 19215,
+      "forks": 2677,
+      "stars_today": 1295,
       "window": "today",
       "language": "Python",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "Thysrael",
         "avatar": "https://github.com/Thysrael.png",
         "url": "https://github.com/Thysrael"
+      }
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 7856,
+      "forks": 755,
+      "stars_today": 519,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "0x0funky",
+        "avatar": "https://github.com/0x0funky.png",
+        "url": "https://github.com/0x0funky"
+      }
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 172645,
+      "forks": 17926,
+      "stars_today": 1280,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "nextlevelbuilder",
+        "avatar": "https://github.com/nextlevelbuilder.png",
+        "url": "https://github.com/nextlevelbuilder"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
+    },
+    {
+      "id": "google/or-tools",
+      "name": "or-tools",
+      "full_name": "google/or-tools",
+      "html_url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "stars": 15119,
+      "forks": 2662,
+      "stars_today": 247,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "google",
+        "avatar": "https://github.com/google.png",
+        "url": "https://github.com/google"
+      }
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 12477,
+      "forks": 1151,
+      "stars_today": 1377,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "kalil0321",
+        "avatar": "https://github.com/kalil0321.png",
+        "url": "https://github.com/kalil0321"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959"
+    },
+    {
+      "id": "anthropics/claude-code-action",
+      "name": "claude-code-action",
+      "full_name": "anthropics/claude-code-action",
+      "html_url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
+      "stars": 10927,
+      "forks": 2414,
+      "stars_today": 251,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "anthropics",
+        "avatar": "https://github.com/anthropics.png",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "id": "thesysdev/openui",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 26570,
+      "forks": 1742,
+      "stars_today": 910,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "thesysdev",
+        "avatar": "https://github.com/thesysdev.png",
+        "url": "https://github.com/thesysdev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "html_url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 61713,
+      "forks": 4781,
+      "stars_today": 437,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "alibaba",
+        "avatar": "https://github.com/alibaba.png",
+        "url": "https://github.com/alibaba"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
+    },
+    {
+      "id": "google-gemini/demolab",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "html_url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 10644,
+      "forks": 658,
+      "stars_today": 736,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T00:23:11.751Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "google-gemini",
+        "avatar": "https://github.com/google-gemini.png",
+        "url": "https://github.com/google-gemini"
+      }
+    },
+    {
+      "id": "future-agi/future-agi",
+      "name": "future-agi",
+      "full_name": "future-agi/future-agi",
+      "html_url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "stars": 6303,
+      "forks": 795,
+      "stars_today": 698,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "future-agi",
+        "avatar": "https://github.com/future-agi.png",
+        "url": "https://github.com/future-agi"
+      }
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "name": "linkedin-skills",
+      "full_name": "sergebulaev/linkedin-skills",
+      "html_url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 7065,
+      "forks": 1109,
+      "stars_today": 214,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "sergebulaev",
+        "avatar": "https://github.com/sergebulaev.png",
+        "url": "https://github.com/sergebulaev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979"
+    },
+    {
+      "id": "meta/astryx",
+      "name": "astryx",
+      "full_name": "meta/astryx",
+      "html_url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "stars": 37719,
+      "forks": 2865,
+      "stars_today": 230,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "meta",
+        "avatar": "https://github.com/meta.png",
+        "url": "https://github.com/meta"
+      }
+    },
+    {
+      "id": "RxinnotRstar/Rxinns-video-museum",
+      "name": "Rxinns-video-museum",
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "html_url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "stars": 6238,
+      "forks": 387,
+      "stars_today": 1526,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "RxinnotRstar",
+        "avatar": "https://github.com/RxinnotRstar.png",
+        "url": "https://github.com/RxinnotRstar"
+      }
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "name": "MinerU",
+      "full_name": "opendatalab/MinerU",
+      "html_url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 86041,
+      "forks": 7054,
+      "stars_today": 51,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "opendatalab",
+        "avatar": "https://github.com/opendatalab.png",
+        "url": "https://github.com/opendatalab"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
+    },
+    {
+      "id": "agegr/pi-web",
+      "name": "pi-web",
+      "full_name": "agegr/pi-web",
+      "html_url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "stars": 9259,
+      "forks": 1415,
+      "stars_today": 126,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-26T00:00:00Z",
+      "first_seen": "2026-12-26T17:00:03.226Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
+      "owner": {
+        "login": "agegr",
+        "avatar": "https://github.com/agegr.png",
+        "url": "https://github.com/agegr"
       }
     },
     {
@@ -40,53 +326,12 @@
       "language": "Dart",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "ccch1mneyyy",
         "avatar": "https://github.com/ccch1mneyyy.png",
         "url": "https://github.com/ccch1mneyyy"
       }
-    },
-    {
-      "id": "google-gemini/demolab",
-      "name": "demolab",
-      "full_name": "google-gemini/demolab",
-      "html_url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "stars": 10413,
-      "forks": 646,
-      "stars_today": 870,
-      "window": "today",
-      "language": "JavaScript",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "google-gemini",
-        "avatar": "https://github.com/google-gemini.png",
-        "url": "https://github.com/google-gemini"
-      }
-    },
-    {
-      "id": "alibaba/open-code-review",
-      "name": "open-code-review",
-      "full_name": "alibaba/open-code-review",
-      "html_url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 61420,
-      "forks": 4753,
-      "stars_today": 469,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "alibaba",
-        "avatar": "https://github.com/alibaba.png",
-        "url": "https://github.com/alibaba"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
     },
     {
       "id": "mlflow/mlflow",
@@ -101,55 +346,13 @@
       "language": "Python",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "mlflow",
         "avatar": "https://github.com/mlflow.png",
         "url": "https://github.com/mlflow"
       },
       "banner_url": "https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22"
-    },
-    {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "name": "ui-ux-pro-max-skill",
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 172159,
-      "forks": 17908,
-      "stars_today": 1962,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "nextlevelbuilder",
-        "avatar": "https://github.com/nextlevelbuilder.png",
-        "url": "https://github.com/nextlevelbuilder"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
-    },
-    {
-      "id": "kalil0321/reverse-api-engineer",
-      "name": "reverse-api-engineer",
-      "full_name": "kalil0321/reverse-api-engineer",
-      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 11972,
-      "forks": 1106,
-      "stars_today": 1504,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "kalil0321",
-        "avatar": "https://github.com/kalil0321.png",
-        "url": "https://github.com/kalil0321"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959"
     },
     {
       "id": "Gamer92000/echo-dot-assist",
@@ -164,7 +367,7 @@
       "language": "C",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "Gamer92000",
         "avatar": "https://github.com/Gamer92000.png",
@@ -184,7 +387,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "ccch1mneyyy",
         "avatar": "https://github.com/ccch1mneyyy.png",
@@ -205,7 +408,7 @@
       "language": "Rust",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "pydantic",
         "avatar": "https://github.com/pydantic.png",
@@ -225,34 +428,13 @@
       "language": "Go",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "armanlife",
         "avatar": "https://github.com/armanlife.png",
         "url": "https://github.com/armanlife"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1424291110/e2c5d5f2-e39c-49af-962a-bcc188b765b7"
-    },
-    {
-      "id": "thesysdev/openui",
-      "name": "openui",
-      "full_name": "thesysdev/openui",
-      "html_url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "stars": 26300,
-      "forks": 1730,
-      "stars_today": 354,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "thesysdev",
-        "avatar": "https://github.com/thesysdev.png",
-        "url": "https://github.com/thesysdev"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
     },
     {
       "id": "BerriAI/litellm",
@@ -267,31 +449,11 @@
       "language": "Python",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "BerriAI",
         "avatar": "https://github.com/BerriAI.png",
         "url": "https://github.com/BerriAI"
-      }
-    },
-    {
-      "id": "0x0funky/agent-sprite-forge",
-      "name": "agent-sprite-forge",
-      "full_name": "0x0funky/agent-sprite-forge",
-      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 7610,
-      "forks": 745,
-      "stars_today": 142,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2026-12-26T00:00:00Z",
-      "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
-      "owner": {
-        "login": "0x0funky",
-        "avatar": "https://github.com/0x0funky.png",
-        "url": "https://github.com/0x0funky"
       }
     },
     {
@@ -307,7 +469,7 @@
       "language": "TypeScript",
       "created_at": "2026-12-26T00:00:00Z",
       "first_seen": "2026-12-26T00:23:11.751Z",
-      "last_seen": "2026-12-26T09:00:02.674Z",
+      "last_seen": "2026-12-26T17:00:03.226Z",
       "owner": {
         "login": "pingdotgg",
         "avatar": "https://github.com/pingdotgg.png",
