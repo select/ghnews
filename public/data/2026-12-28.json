@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-28",
+  "since": "daily",
+  "fetched_at": "2026-12-28T14:02:48.208Z",
+  "first_fetched_at": "2026-12-28T14:02:48.208Z",
+  "snapshots": 1,
+  "updated_at": "2026-12-28T14:02:48.208Z",
+  "total_count": 9,
+  "items": [
+    {
+      "id": "Thysrael/Horizon",
+      "name": "Horizon",
+      "full_name": "Thysrael/Horizon",
+      "html_url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 22219,
+      "forks": 2932,
+      "stars_today": 1851,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "Thysrael",
+        "avatar": "https://github.com/Thysrael.png",
+        "url": "https://github.com/Thysrael"
+      }
+    },
+    {
+      "id": "thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "full_name": "thisnick/agent-wechat",
+      "html_url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 2998,
+      "forks": 1387,
+      "stars_today": 1183,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "thisnick",
+        "avatar": "https://github.com/thisnick.png",
+        "url": "https://github.com/thisnick"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 27030,
+      "forks": 4724,
+      "stars_today": 1547,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "BitterSecurity",
+        "avatar": "https://github.com/BitterSecurity.png",
+        "url": "https://github.com/BitterSecurity"
+      }
+    },
+    {
+      "id": "NVIDIA/warp",
+      "name": "warp",
+      "full_name": "NVIDIA/warp",
+      "html_url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "stars": 8471,
+      "forks": 856,
+      "stars_today": 680,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "NVIDIA",
+        "avatar": "https://github.com/NVIDIA.png",
+        "url": "https://github.com/NVIDIA"
+      }
+    },
+    {
+      "id": "lusor-ai/lusor",
+      "name": "lusor",
+      "full_name": "lusor-ai/lusor",
+      "html_url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "stars": 2282,
+      "forks": 373,
+      "stars_today": 922,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "lusor-ai",
+        "avatar": "https://github.com/lusor-ai.png",
+        "url": "https://github.com/lusor-ai"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1400177826/c567042f-4f8e-43cc-ad38-54144fbd6209"
+    },
+    {
+      "id": "google/or-tools",
+      "name": "or-tools",
+      "full_name": "google/or-tools",
+      "html_url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "stars": 16313,
+      "forks": 2783,
+      "stars_today": 604,
+      "window": "today",
+      "language": "C++",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "google",
+        "avatar": "https://github.com/google.png",
+        "url": "https://github.com/google"
+      }
+    },
+    {
+      "id": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "full_name": "Panniantong/Agent-Reach",
+      "html_url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 128056,
+      "forks": 11575,
+      "stars_today": 2228,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "Panniantong",
+        "avatar": "https://github.com/Panniantong.png",
+        "url": "https://github.com/Panniantong"
+      }
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "name": "MinerU",
+      "full_name": "opendatalab/MinerU",
+      "html_url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 87898,
+      "forks": 7140,
+      "stars_today": 1076,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "opendatalab",
+        "avatar": "https://github.com/opendatalab.png",
+        "url": "https://github.com/opendatalab"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "name": "linkedin-skills",
+      "full_name": "sergebulaev/linkedin-skills",
+      "html_url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 8565,
+      "forks": 1178,
+      "stars_today": 911,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T14:02:48.208Z",
+      "last_seen": "2026-12-28T14:02:48.208Z",
+      "owner": {
+        "login": "sergebulaev",
+        "avatar": "https://github.com/sergebulaev.png",
+        "url": "https://github.com/sergebulaev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979"
+    }
+  ]
+}
