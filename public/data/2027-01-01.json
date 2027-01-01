@@ -1,12 +1,315 @@
 {
   "date": "2027-01-01",
   "since": "daily",
-  "fetched_at": "2027-01-01T09:00:02.724Z",
+  "fetched_at": "2027-01-01T17:00:03.167Z",
   "first_fetched_at": "2027-01-01T09:00:02.724Z",
-  "snapshots": 1,
-  "updated_at": "2027-01-01T09:00:02.724Z",
-  "total_count": 11,
+  "snapshots": 2,
+  "updated_at": "2027-01-01T17:00:03.167Z",
+  "total_count": 19,
   "items": [
+    {
+      "id": "physicsdolphin/nv-uefi-unlocker",
+      "name": "nv-uefi-unlocker",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": 9018,
+      "forks": 612,
+      "stars_today": 1568,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "physicsdolphin",
+        "avatar": "https://github.com/physicsdolphin.png",
+        "url": "https://github.com/physicsdolphin"
+      }
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 364394,
+      "forks": 30822,
+      "stars_today": 1052,
+      "window": "today",
+      "language": "Shell",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "mattpocock",
+        "avatar": "https://github.com/mattpocock.png",
+        "url": "https://github.com/mattpocock"
+      }
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "name": "firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "html_url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228034,
+      "forks": 11904,
+      "stars_today": 912,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "firecrawl",
+        "avatar": "https://github.com/firecrawl.png",
+        "url": "https://github.com/firecrawl"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b"
+    },
+    {
+      "id": "t8y2/motty",
+      "name": "motty",
+      "full_name": "t8y2/motty",
+      "html_url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "stars": 6761,
+      "forks": 617,
+      "stars_today": 160,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "t8y2",
+        "avatar": "https://github.com/t8y2.png",
+        "url": "https://github.com/t8y2"
+      }
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": 42349,
+      "forks": 2807,
+      "stars_today": 37,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "AlexsJones",
+        "avatar": "https://github.com/AlexsJones.png",
+        "url": "https://github.com/AlexsJones"
+      }
+    },
+    {
+      "id": "OpenBMB/MiniCPM-o",
+      "name": "MiniCPM-o",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "stars": 28268,
+      "forks": 2225,
+      "stars_today": 365,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "OpenBMB",
+        "avatar": "https://github.com/OpenBMB.png",
+        "url": "https://github.com/OpenBMB"
+      }
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "html_url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 56284,
+      "forks": 6639,
+      "stars_today": 450,
+      "window": "today",
+      "language": "TypeScript",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "KeygraphHQ",
+        "avatar": "https://github.com/KeygraphHQ.png",
+        "url": "https://github.com/KeygraphHQ"
+      }
+    },
+    {
+      "id": "soxoj/maigret",
+      "name": "maigret",
+      "full_name": "soxoj/maigret",
+      "html_url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": 43480,
+      "forks": 3614,
+      "stars_today": 683,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "soxoj",
+        "avatar": "https://github.com/soxoj.png",
+        "url": "https://github.com/soxoj"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db"
+    },
+    {
+      "id": "google/osv-scanner",
+      "name": "osv-scanner",
+      "full_name": "google/osv-scanner",
+      "html_url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "stars": 12480,
+      "forks": 972,
+      "stars_today": 160,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "google",
+        "avatar": "https://github.com/google.png",
+        "url": "https://github.com/google"
+      }
+    },
+    {
+      "id": "LadybirdBrowser/ladybird",
+      "name": "ladybird",
+      "full_name": "LadybirdBrowser/ladybird",
+      "html_url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "stars": 73490,
+      "forks": 3558,
+      "stars_today": 168,
+      "window": "today",
+      "language": "Rust",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "LadybirdBrowser",
+        "avatar": "https://github.com/LadybirdBrowser.png",
+        "url": "https://github.com/LadybirdBrowser"
+      }
+    },
+    {
+      "id": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "html_url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "stars": 86452,
+      "forks": 8118,
+      "stars_today": 244,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "unslothai",
+        "avatar": "https://github.com/unslothai.png",
+        "url": "https://github.com/unslothai"
+      }
+    },
+    {
+      "id": "huggingface/speech-to-speech",
+      "name": "speech-to-speech",
+      "full_name": "huggingface/speech-to-speech",
+      "html_url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "stars": 14575,
+      "forks": 1799,
+      "stars_today": 225,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "huggingface",
+        "avatar": "https://github.com/huggingface.png",
+        "url": "https://github.com/huggingface"
+      }
+    },
+    {
+      "id": "hatchet-dev/hatchet",
+      "name": "hatchet",
+      "full_name": "hatchet-dev/hatchet",
+      "html_url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": 9013,
+      "forks": 614,
+      "stars_today": 313,
+      "window": "today",
+      "language": "Go",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "hatchet-dev",
+        "avatar": "https://github.com/hatchet-dev.png",
+        "url": "https://github.com/hatchet-dev"
+      }
+    },
+    {
+      "id": "NVIDIA/SkillEvaluator",
+      "name": "SkillEvaluator",
+      "full_name": "NVIDIA/SkillEvaluator",
+      "html_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": 5592,
+      "forks": 494,
+      "stars_today": 153,
+      "window": "today",
+      "language": "Python",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "NVIDIA",
+        "avatar": "https://github.com/NVIDIA.png",
+        "url": "https://github.com/NVIDIA"
+      }
+    },
+    {
+      "id": "DavidHDev/react-bits",
+      "name": "react-bits",
+      "full_name": "DavidHDev/react-bits",
+      "html_url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "stars": 56365,
+      "forks": 2944,
+      "stars_today": 374,
+      "window": "today",
+      "language": "JavaScript",
+      "created_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01T17:00:03.167Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
+      "owner": {
+        "login": "DavidHDev",
+        "avatar": "https://github.com/DavidHDev.png",
+        "url": "https://github.com/DavidHDev"
+      },
+      "banner_url": "https://repository-images.githubusercontent.com/838695230/158ba734-1983-47e7-b33b-d50767eb3e2d"
+    },
     {
       "id": "0x0funky/agent-sprite-forge",
       "name": "agent-sprite-forge",
@@ -20,51 +323,11 @@
       "language": "Python",
       "created_at": "2027-01-01T00:00:00Z",
       "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
       "owner": {
         "login": "0x0funky",
         "avatar": "https://github.com/0x0funky.png",
         "url": "https://github.com/0x0funky"
-      }
-    },
-    {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "full_name": "mattpocock/skills",
-      "html_url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 363919,
-      "forks": 30784,
-      "stars_today": 1489,
-      "window": "today",
-      "language": "Shell",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "mattpocock",
-        "avatar": "https://github.com/mattpocock.png",
-        "url": "https://github.com/mattpocock"
-      }
-    },
-    {
-      "id": "KeygraphHQ/shannon",
-      "name": "shannon",
-      "full_name": "KeygraphHQ/shannon",
-      "html_url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": 56143,
-      "forks": 6625,
-      "stars_today": 207,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "KeygraphHQ",
-        "avatar": "https://github.com/KeygraphHQ.png",
-        "url": "https://github.com/KeygraphHQ"
       }
     },
     {
@@ -80,55 +343,13 @@
       "language": "Python",
       "created_at": "2027-01-01T00:00:00Z",
       "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
       "owner": {
         "login": "opendatalab",
         "avatar": "https://github.com/opendatalab.png",
         "url": "https://github.com/opendatalab"
       },
       "banner_url": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
-    },
-    {
-      "id": "soxoj/maigret",
-      "name": "maigret",
-      "full_name": "soxoj/maigret",
-      "html_url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "stars": 43180,
-      "forks": 3592,
-      "stars_today": 152,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "soxoj",
-        "avatar": "https://github.com/soxoj.png",
-        "url": "https://github.com/soxoj"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db"
-    },
-    {
-      "id": "firecrawl/firecrawl",
-      "name": "firecrawl",
-      "full_name": "firecrawl/firecrawl",
-      "html_url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 227644,
-      "forks": 11878,
-      "stars_today": 1189,
-      "window": "today",
-      "language": "TypeScript",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "firecrawl",
-        "avatar": "https://github.com/firecrawl.png",
-        "url": "https://github.com/firecrawl"
-      },
-      "banner_url": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b"
     },
     {
       "id": "shinyobjectz/raea",
@@ -143,33 +364,13 @@
       "language": "TypeScript",
       "created_at": "2027-01-01T00:00:00Z",
       "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
       "owner": {
         "login": "shinyobjectz",
         "avatar": "https://github.com/shinyobjectz.png",
         "url": "https://github.com/shinyobjectz"
       },
       "banner_url": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2"
-    },
-    {
-      "id": "hatchet-dev/hatchet",
-      "name": "hatchet",
-      "full_name": "hatchet-dev/hatchet",
-      "html_url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "stars": 8866,
-      "forks": 604,
-      "stars_today": 35,
-      "window": "today",
-      "language": "Go",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "hatchet-dev",
-        "avatar": "https://github.com/hatchet-dev.png",
-        "url": "https://github.com/hatchet-dev"
-      }
     },
     {
       "id": "bytedance/deer-flow",
@@ -184,51 +385,11 @@
       "language": "Python",
       "created_at": "2027-01-01T00:00:00Z",
       "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
+      "last_seen": "2027-01-01T17:00:03.167Z",
       "owner": {
         "login": "bytedance",
         "avatar": "https://github.com/bytedance.png",
         "url": "https://github.com/bytedance"
-      }
-    },
-    {
-      "id": "physicsdolphin/nv-uefi-unlocker",
-      "name": "nv-uefi-unlocker",
-      "full_name": "physicsdolphin/nv-uefi-unlocker",
-      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "stars": 8203,
-      "forks": 575,
-      "stars_today": 1774,
-      "window": "today",
-      "language": "Rust",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "physicsdolphin",
-        "avatar": "https://github.com/physicsdolphin.png",
-        "url": "https://github.com/physicsdolphin"
-      }
-    },
-    {
-      "id": "OpenBMB/MiniCPM-o",
-      "name": "MiniCPM-o",
-      "full_name": "OpenBMB/MiniCPM-o",
-      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "stars": 28163,
-      "forks": 2217,
-      "stars_today": 213,
-      "window": "today",
-      "language": "Python",
-      "created_at": "2027-01-01T00:00:00Z",
-      "first_seen": "2027-01-01T09:00:02.724Z",
-      "last_seen": "2027-01-01T09:00:02.724Z",
-      "owner": {
-        "login": "OpenBMB",
-        "avatar": "https://github.com/OpenBMB.png",
-        "url": "https://github.com/OpenBMB"
       }
     }
   ]
